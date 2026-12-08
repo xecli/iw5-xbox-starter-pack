@@ -37,5 +37,9 @@ says what was changed.
   (`mods/cx_vehicle/assets/vehicles/remote_ugv_mp`), the metal bucket's physics preset
   (`mods/cx_physpreset/assets/physic/bucket_metal`) and the surface effects table
   (`mods/cx_surfacefx/assets/surfacefx/.json`), each in the example's `mod.ff`.
+- `cx_rain`, `cx_snow`: Dome's edge haze effect, unpacked with OpenAssetTools, with its colours changed
+  (`assets/fx/weather/sand_storm_mp_dome_exterior.json`), and the game's material cloud_snowflake01 under a new name,
+  with its technique set and sort key changed (`mods/cx_rain/assets/materials/cx_rain_drop_outdoor.json`,
+  `mods/cx_snow/assets/materials/cx_snow_flake_outdoor.json`), each in the example's `mod.ff`.
 - `cx_config`: the game's System Link config file with one line changed (`default_systemlink.cfg` in
   `mods/cx_config/loose/` and `console/_codxe/games/iw5/mods/cx_config/`).

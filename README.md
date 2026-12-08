@@ -1,7 +1,7 @@
-<p align="center"><img src="docs/images/header.png" width="888" alt="Starter Pack v1.0.0: example mods for CodXe IW5, with sources to build your own"></p>
+<p align="center"><img src="docs/images/header.png" width="888" alt="Starter Pack v1.0.1: example mods for CodXe IW5, with sources to build your own"></p>
 
 <p align="center">
-  <a href="https://github.com/xecli/iw5-xbox-starter-pack/releases"><img src="docs/images/badge-release.svg" alt="Release v1.0.0"></a>
+  <a href="https://github.com/xecli/iw5-xbox-starter-pack/releases"><img src="docs/images/badge-release.svg" alt="Release v1.0.1"></a>
   <a href="#install"><img src="docs/images/badge-platform.svg" alt="Platform: Xbox 360, MW3 TU24"></a>
 </p>
 
@@ -27,8 +27,9 @@ On as soon as you install it:
 
 Off until you turn them on:
 
-- 28 example mods, one for each kind of mod: a script, sounds, animations, menus, effects, a weapon with its own
-  model, a weapon pack, icons, a sky, a camo set, a tracer, a vehicle and more. See [The examples](#the-examples).
+- 30 example mods, one for each kind of mod: a script, sounds, animations, menus, effects, a weapon with its own
+  model, a weapon pack, icons, a sky, rain and snow, a camo set, a tracer, a vehicle and more. See
+  [The examples](#the-examples).
 
 For your PC:
 
@@ -40,7 +41,7 @@ For your PC:
 
 You need [CodXe IW5 v1.0.0](https://github.com/xecli/codxe/tree/iw5) installed and working.
 
-1. Download `starter-pack-v1.0.0.zip` from this repository's
+1. Download `starter-pack-v1.0.1.zip` from this repository's
    [Releases](https://github.com/xecli/iw5-xbox-starter-pack/releases) (it is also on the [CodXe IW5 release
    page](https://github.com/xecli/codxe/releases)) and extract it on your PC. It holds `_codxe` (for the console), and
    `source` and `tools` (for your PC).
@@ -113,6 +114,8 @@ again. Its source is in the zip's `source` folder (in this repository: `mods/<ex
 
 - `cx_tracer`: the assault rifle tracer: thick and magenta, on every shot.
 - `cx_surfacefx`: the surface effects table: spark bursts where your empty cases land.
+- `cx_rain`: rain on Dome, with splashes at your feet, grey fog, a darker vision file and an overcast sky.
+- `cx_snow`: snow on Dome, with thick white fog, a cold vision file and a pale snow sky.
 
 **Pictures**
 
@@ -139,6 +142,8 @@ above and have no folder in `source`; `gtnw` keeps its script source, `gtnw.gsc`
 
 When two examples replace the same thing, the one listed later in `"base_mods"` wins: `cx_examples` and
 `cx_menusound` both replace the cursor sound, and `cx_anim_sprint` and `cx_anim_newname` both change the SMG sprint.
+`cx_rain` and `cx_snow` replace the same vision file and sky of Dome, so load only one of them, and neither with
+`cx_skybox` (the same sky) or `cx_examples` (the same vision file).
 
 ## Make your own mod
 
@@ -201,7 +206,7 @@ Call of Duty: Modern Warfare 3 is a game by Infinity Ward and Activision. This p
 
 - [CodXe IW5](https://github.com/xecli/codxe/tree/iw5): the plugin. Install it first.
 - [Starter Pack](https://github.com/xecli/iw5-xbox-starter-pack) (this repository): menu theme, fonts, Global
-  Thermonuclear War, a test room, 28 example mods and one source-only example, each with its source.
+  Thermonuclear War, a test room, 30 example mods and one source-only example, each with its source.
 - [Bot Warfare SE 2.4.1-XenonSE](https://github.com/xecli/iw5-bot-warfare-xenon/tree/xenonse): bots, with a host menu
   made for a TV and a controller.
 - [IW5 Xbox Script Collection](https://github.com/xecli/IW5-Xbox-Script-Collection/tree/xbox-ports): game modes and

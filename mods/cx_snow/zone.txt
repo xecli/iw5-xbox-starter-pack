@@ -1,0 +1,6 @@
+techniqueset,,particle_cloud_outdoor
+image,,snowflake#0
+material,cx_snow_flake_outdoor
+fx,cx_snow/snow_dome
+fx,weather/sand_storm_mp_dome_exterior
+scriptfile,scripts/cx_snow

@@ -6,7 +6,7 @@
 Runs mods/<mod>/build.py for each mod; the output goes to mods/<mod>/build/. Stops at the first mod that fails.
 --zones is a folder with code_post_gfx_mp.ff and common_mp.ff copied from your own console: the examples that link
 against the game's assets (menus, animations, weapons, effects, sounds, attachment, tracer, vehicle, phys preset,
-surface effects) need it and are skipped without it.
+surface effects, rain, snow) need it and are skipped without it.
 cx_heron and cx_heronpack are not built here (they also need texconv and an unpacked common_mp, see
 mods/cx_heron/README.md and mods/cx_heronpack/README.md); the loose
 file examples (cx_icons, cx_waypoints, cx_skybox, cx_gloves, cx_loadscreen, cx_camos, cx_config) have nothing to
@@ -23,7 +23,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ZONE_MODS = {'cx_hudmenu': False, 'cx_anim_viewmodel': False, 'cx_anim_sprint': False, 'cx_anim_newname': False,
              'cx_popup': True, 'cx_fx': True, 'cx_wpnicon': True, 'cx_weaponsounds': False, 'cx_menumusic': False,
              'cx_attachment': False, 'cx_tracer': False, 'cx_vehicle': False, 'cx_physpreset': False,
-             'cx_surfacefx': False}
+             'cx_surfacefx': False, 'cx_rain': True, 'cx_snow': True}
 
 
 def main():

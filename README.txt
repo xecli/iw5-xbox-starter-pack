@@ -1,10 +1,10 @@
-CodXe IW5 Starter Pack v1.0.0
+CodXe IW5 Starter Pack v1.0.1
 =============================
 
 Optional content for CodXe IW5 v1.0.0 (Call of Duty: Modern Warfare 3,
 Xbox 360, title update 24). CodXe IW5 on its own keeps the game's stock look
 and brings no content. This pack adds a look, a game mode, a small test map and
-28 example mods with their source, plus the source of one more example
+30 example mods with their source, plus the source of one more example
 (cx_reskin, player models) that you build from your own game files.
 
 In this zip
@@ -113,6 +113,10 @@ Effects
                      shot
 - cx_surfacefx       the surface effects table: spark bursts where your
                      empty cases land
+- cx_rain            rain on Dome, with splashes at your feet, grey fog,
+                     a darker vision file and an overcast sky
+- cx_snow            snow on Dome, with thick white fog, a cold vision
+                     file and a pale snow sky
 
 Pictures
 - cx_icons           27 menu and HUD pictures: emblem, title, prestige
@@ -140,7 +144,9 @@ Weapons, models and animations
 
 When two mods replace the same thing, the one listed later wins:
 cx_examples and cx_menusound both replace the cursor sound, cx_anim_sprint
-and cx_anim_newname both change the SMG sprint.
+and cx_anim_newname both change the SMG sprint. cx_rain and cx_snow replace
+the same vision file and sky of Dome: load only one of them, and neither
+with cx_skybox (the same sky) or cx_examples (the same vision file).
 
 Make your own mod
 -----------------
@@ -199,7 +205,8 @@ Known limits
   some menus takes a little more or less room.
 - CodXe IW5 loads at most 256 loose pictures per launch, all mods and
   folders together. The pack's menu pictures use 3, cx_skybox 1,
-  cx_loadscreen 1, cx_gloves 6, the camo set 9 and cx_icons 27.
+  cx_rain 1, cx_snow 1, cx_loadscreen 1, cx_gloves 6, the camo set 9 and
+  cx_icons 27.
 - New sounds need xma2encode from the Xbox 360 SDK. It is not in this zip
   and is not a public download. The sound examples come with their sounds
   already encoded.

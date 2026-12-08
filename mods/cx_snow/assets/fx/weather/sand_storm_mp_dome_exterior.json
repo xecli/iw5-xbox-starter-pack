@@ -1,0 +1,2034 @@
+{
+    "_type": "fx",
+    "_version": 1,
+    "_game": "iw5xenon",
+    "flags": 0,
+    "msecLoopingLife": 2147483647,
+    "occlusionQueryDepthBias": 0.0,
+    "occlusionQueryFadeIn": 0,
+    "occlusionQueryFadeOut": 0,
+    "occlusionQueryScaleRange": {
+        "base": 1.0,
+        "amplitude": 0.0
+    },
+    "looping": [
+        {
+            "type": "tail",
+            "flags": 285213254,
+            "spawnLooping": {
+                "intervalMsec": 600,
+                "count": 2147483647
+            },
+            "spawnRange": {
+                "base": 0.0,
+                "amplitude": 4500.0
+            },
+            "fadeInRange": {
+                "base": 0.0,
+                "amplitude": 0.0
+            },
+            "fadeOutRange": {
+                "base": 0.0,
+                "amplitude": 0.0
+            },
+            "spawnFrustumCullRadius": 2000.0,
+            "spawnDelayMsec": {
+                "base": 0,
+                "amplitude": 0
+            },
+            "lifeSpanMsec": {
+                "base": 2500,
+                "amplitude": 0
+            },
+            "spawnOrigin": [
+                {
+                    "base": 100.0,
+                    "amplitude": 300.0
+                },
+                {
+                    "base": -1200.0,
+                    "amplitude": 1200.0
+                },
+                {
+                    "base": -1200.0,
+                    "amplitude": 2400.0
+                }
+            ],
+            "spawnOffsetRadius": {
+                "base": 20.0,
+                "amplitude": 180.0
+            },
+            "spawnOffsetHeight": {
+                "base": 1.0,
+                "amplitude": 0.0
+            },
+            "spawnAngles": [
+                {
+                    "base": 0.0,
+                    "amplitude": 0.0
+                },
+                {
+                    "base": 0.0,
+                    "amplitude": 0.0
+                },
+                {
+                    "base": 0.0,
+                    "amplitude": 0.0
+                }
+            ],
+            "angularVelocity": [
+                {
+                    "base": 0.0,
+                    "amplitude": 0.0
+                },
+                {
+                    "base": 0.0,
+                    "amplitude": 0.0
+                },
+                {
+                    "base": 0.0,
+                    "amplitude": 0.0
+                }
+            ],
+            "initialRotation": {
+                "base": 0.0,
+                "amplitude": 0.0
+            },
+            "gravity": {
+                "base": 0.0,
+                "amplitude": 0.0
+            },
+            "reflectionFactor": {
+                "base": 1.0,
+                "amplitude": 0.0
+            },
+            "atlas": {
+                "behavior": 1,
+                "index": 0,
+                "fps": 24,
+                "loopCount": 1,
+                "colIndexBits": 2,
+                "rowIndexBits": 2,
+                "entryCount": 16
+            },
+            "velSamples": [
+                {
+                    "local": {
+                        "velocity": {
+                            "base": [
+                                0.0,
+                                1.0,
+                                0.0
+                            ],
+                            "amplitude": [
+                                0.0,
+                                -0.4976080060005188,
+                                0.0
+                            ]
+                        },
+                        "totalDelta": {
+                            "base": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "amplitude": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ]
+                        }
+                    },
+                    "world": {
+                        "velocity": {
+                            "base": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "amplitude": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ]
+                        },
+                        "totalDelta": {
+                            "base": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "amplitude": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ]
+                        }
+                    }
+                },
+                {
+                    "local": {
+                        "velocity": {
+                            "base": [
+                                0.0,
+                                1.0,
+                                0.0
+                            ],
+                            "amplitude": [
+                                0.0,
+                                -0.4976080060005188,
+                                0.0
+                            ]
+                        },
+                        "totalDelta": {
+                            "base": [
+                                0.0,
+                                1.0,
+                                0.0
+                            ],
+                            "amplitude": [
+                                0.0,
+                                -0.4976080060005188,
+                                0.0
+                            ]
+                        }
+                    },
+                    "world": {
+                        "velocity": {
+                            "base": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "amplitude": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ]
+                        },
+                        "totalDelta": {
+                            "base": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "amplitude": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ]
+                        }
+                    }
+                }
+            ],
+            "visSamples": [
+                {
+                    "base": {
+                        "color": [
+                            0,
+                            225,
+                            235,
+                            245
+                        ],
+                        "rotationDelta": -0.0,
+                        "rotationTotal": 0.0,
+                        "size": [
+                            450.0,
+                            1350.0
+                        ],
+                        "scale": 0.0
+                    },
+                    "amplitude": {
+                        "color": [
+                            0,
+                            184,
+                            192,
+                            200
+                        ],
+                        "rotationDelta": 0.0,
+                        "rotationTotal": 0.0,
+                        "size": [
+                            0.0,
+                            -692.5324096679688
+                        ],
+                        "scale": 0.0
+                    }
+                },
+                {
+                    "base": {
+                        "color": [
+                            93,
+                            225,
+                            235,
+                            245
+                        ],
+                        "rotationDelta": -0.0,
+                        "rotationTotal": 0.0,
+                        "size": [
+                            450.0,
+                            1350.0
+                        ],
+                        "scale": 0.0
+                    },
+                    "amplitude": {
+                        "color": [
+                            93,
+                            181,
+                            189,
+                            197
+                        ],
+                        "rotationDelta": 0.0,
+                        "rotationTotal": 0.0,
+                        "size": [
+                            0.0,
+                            -693.5064697265625
+                        ],
+                        "scale": 0.0
+                    }
+                },
+                {
+                    "base": {
+                        "color": [
+                            184,
+                            224,
+                            234,
+                            244
+                        ],
+                        "rotationDelta": -0.0,
+                        "rotationTotal": 0.0,
+                        "size": [
+                            450.0,
+                            1350.0
+                        ],
+                        "scale": 0.0
+                    },
+                    "amplitude": {
+                        "color": [
+                            184,
+                            179,
+                            187,
+                            194
+                        ],
+                        "rotationDelta": 0.0,
+                        "rotationTotal": 0.0,
+                        "size": [
+                            0.0,
+                            -694.48046875
+                        ],
+                        "scale": 0.0
+                    }
+                },
+                {
+                    "base": {
+                        "color": [
+                            194,
+                            223,
+                            233,
+                            242
+                        ],
+                        "rotationDelta": -0.0,
+                        "rotationTotal": 0.0,
+                        "size": [
+                            450.0,
+                            1350.0
+                        ],
+                        "scale": 0.0
+                    },
+                    "amplitude": {
+                        "color": [
+                            194,
+                            177,
+                            184,
+                            192
+                        ],
+                        "rotationDelta": 0.0,
+                        "rotationTotal": 0.0,
+                        "size": [
+                            0.0,
+                            -695.4545288085938
+                        ],
+                        "scale": 0.0
+                    }
+                },
+                {
+                    "base": {
+                        "color": [
+                            194,
+                            222,
+                            232,
+                            241
+                        ],
+                        "rotationDelta": -0.0,
+                        "rotationTotal": 0.0,
+                        "size": [
+                            450.0,
+                            1350.0
+                        ],
+                        "scale": 0.0
+                    },
+                    "amplitude": {
+                        "color": [
+                            194,
+                            174,
+                            182,
+                            190
+                        ],
+                        "rotationDelta": 0.0,
+                        "rotationTotal": 0.0,
+                        "size": [
+                            0.0,
+                            -696.4285278320312
+                        ],
+                        "scale": 0.0
+                    }
+                },
+                {
+                    "base": {
+                        "color": [
+                            194,
+                            222,
+                            232,
+                            241
+                        ],
+                        "rotationDelta": -0.0,
+                        "rotationTotal": 0.0,
+                        "size": [
+                            450.0,
+                            1350.0
+                        ],
+                        "scale": 0.0
+                    },
+                    "amplitude": {
+                        "color": [
+                            194,
+                            171,
+                            179,
+                            186
+                        ],
+                        "rotationDelta": 0.0,
+                        "rotationTotal": 0.0,
+                        "size": [
+                            0.0,
+                            -697.402587890625
+                        ],
+                        "scale": 0.0
+                    }
+                },
+                {
+                    "base": {
+                        "color": [
+                            192,
+                            221,
+                            230,
+                            240
+                        ],
+                        "rotationDelta": -0.0,
+                        "rotationTotal": 0.0,
+                        "size": [
+                            450.0,
+                            1350.0
+                        ],
+                        "scale": 0.0
+                    },
+                    "amplitude": {
+                        "color": [
+                            192,
+                            169,
+                            176,
+                            184
+                        ],
+                        "rotationDelta": 0.0,
+                        "rotationTotal": 0.0,
+                        "size": [
+                            0.0,
+                            -698.3765869140625
+                        ],
+                        "scale": 0.0
+                    }
+                },
+                {
+                    "base": {
+                        "color": [
+                            192,
+                            220,
+                            229,
+                            239
+                        ],
+                        "rotationDelta": -0.0,
+                        "rotationTotal": 0.0,
+                        "size": [
+                            450.0,
+                            1350.0
+                        ],
+                        "scale": 0.0
+                    },
+                    "amplitude": {
+                        "color": [
+                            192,
+                            167,
+                            174,
+                            181
+                        ],
+                        "rotationDelta": 0.0,
+                        "rotationTotal": 0.0,
+                        "size": [
+                            0.0,
+                            -699.3506469726562
+                        ],
+                        "scale": 0.0
+                    }
+                },
+                {
+                    "base": {
+                        "color": [
+                            192,
+                            219,
+                            228,
+                            238
+                        ],
+                        "rotationDelta": -0.0,
+                        "rotationTotal": 0.0,
+                        "size": [
+                            450.0,
+                            1350.0
+                        ],
+                        "scale": 0.0
+                    },
+                    "amplitude": {
+                        "color": [
+                            192,
+                            164,
+                            172,
+                            179
+                        ],
+                        "rotationDelta": 0.0,
+                        "rotationTotal": 0.0,
+                        "size": [
+                            0.0,
+                            -700.3246459960938
+                        ],
+                        "scale": 0.0
+                    }
+                },
+                {
+                    "base": {
+                        "color": [
+                            192,
+                            219,
+                            228,
+                            238
+                        ],
+                        "rotationDelta": -0.0,
+                        "rotationTotal": 0.0,
+                        "size": [
+                            450.0,
+                            1350.0
+                        ],
+                        "scale": 0.0
+                    },
+                    "amplitude": {
+                        "color": [
+                            192,
+                            162,
+                            169,
+                            176
+                        ],
+                        "rotationDelta": 0.0,
+                        "rotationTotal": 0.0,
+                        "size": [
+                            0.0,
+                            -701.2986450195312
+                        ],
+                        "scale": 0.0
+                    }
+                },
+                {
+                    "base": {
+                        "color": [
+                            192,
+                            217,
+                            227,
+                            236
+                        ],
+                        "rotationDelta": -0.0,
+                        "rotationTotal": 0.0,
+                        "size": [
+                            450.0,
+                            1350.0
+                        ],
+                        "scale": 0.0
+                    },
+                    "amplitude": {
+                        "color": [
+                            192,
+                            160,
+                            167,
+                            174
+                        ],
+                        "rotationDelta": 0.0,
+                        "rotationTotal": 0.0,
+                        "size": [
+                            0.0,
+                            -702.272705078125
+                        ],
+                        "scale": 0.0
+                    }
+                },
+                {
+                    "base": {
+                        "color": [
+                            192,
+                            216,
+                            226,
+                            235
+                        ],
+                        "rotationDelta": -0.0,
+                        "rotationTotal": 0.0,
+                        "size": [
+                            450.0,
+                            1350.0
+                        ],
+                        "scale": 0.0
+                    },
+                    "amplitude": {
+                        "color": [
+                            192,
+                            158,
+                            165,
+                            172
+                        ],
+                        "rotationDelta": 0.0,
+                        "rotationTotal": 0.0,
+                        "size": [
+                            0.0,
+                            -703.2467041015625
+                        ],
+                        "scale": 0.0
+                    }
+                },
+                {
+                    "base": {
+                        "color": [
+                            192,
+                            216,
+                            226,
+                            235
+                        ],
+                        "rotationDelta": -0.0,
+                        "rotationTotal": 0.0,
+                        "size": [
+                            450.0,
+                            1350.0
+                        ],
+                        "scale": 0.0
+                    },
+                    "amplitude": {
+                        "color": [
+                            192,
+                            155,
+                            161,
+                            168
+                        ],
+                        "rotationDelta": 0.0,
+                        "rotationTotal": 0.0,
+                        "size": [
+                            0.0,
+                            -704.2207641601562
+                        ],
+                        "scale": 0.0
+                    }
+                },
+                {
+                    "base": {
+                        "color": [
+                            192,
+                            215,
+                            225,
+                            234
+                        ],
+                        "rotationDelta": -0.0,
+                        "rotationTotal": 0.0,
+                        "size": [
+                            450.0,
+                            1350.0
+                        ],
+                        "scale": 0.0
+                    },
+                    "amplitude": {
+                        "color": [
+                            192,
+                            152,
+                            159,
+                            166
+                        ],
+                        "rotationDelta": 0.0,
+                        "rotationTotal": 0.0,
+                        "size": [
+                            0.0,
+                            -705.1947631835938
+                        ],
+                        "scale": 0.0
+                    }
+                },
+                {
+                    "base": {
+                        "color": [
+                            192,
+                            214,
+                            223,
+                            233
+                        ],
+                        "rotationDelta": -0.0,
+                        "rotationTotal": 0.0,
+                        "size": [
+                            450.0,
+                            1350.0
+                        ],
+                        "scale": 0.0
+                    },
+                    "amplitude": {
+                        "color": [
+                            192,
+                            151,
+                            158,
+                            164
+                        ],
+                        "rotationDelta": 0.0,
+                        "rotationTotal": 0.0,
+                        "size": [
+                            0.0,
+                            -706.1688232421875
+                        ],
+                        "scale": 0.0
+                    }
+                },
+                {
+                    "base": {
+                        "color": [
+                            192,
+                            214,
+                            223,
+                            233
+                        ],
+                        "rotationDelta": -0.0,
+                        "rotationTotal": 0.0,
+                        "size": [
+                            450.0,
+                            1350.0
+                        ],
+                        "scale": 0.0
+                    },
+                    "amplitude": {
+                        "color": [
+                            192,
+                            149,
+                            156,
+                            162
+                        ],
+                        "rotationDelta": 0.0,
+                        "rotationTotal": 0.0,
+                        "size": [
+                            0.0,
+                            -707.142822265625
+                        ],
+                        "scale": 0.0
+                    }
+                },
+                {
+                    "base": {
+                        "color": [
+                            141,
+                            213,
+                            222,
+                            232
+                        ],
+                        "rotationDelta": -0.0,
+                        "rotationTotal": 0.0,
+                        "size": [
+                            450.0,
+                            1350.0
+                        ],
+                        "scale": 0.0
+                    },
+                    "amplitude": {
+                        "color": [
+                            141,
+                            147,
+                            153,
+                            160
+                        ],
+                        "rotationDelta": 0.0,
+                        "rotationTotal": 0.0,
+                        "size": [
+                            0.0,
+                            -708.1168823242188
+                        ],
+                        "scale": 0.0
+                    }
+                },
+                {
+                    "base": {
+                        "color": [
+                            70,
+                            212,
+                            221,
+                            230
+                        ],
+                        "rotationDelta": -0.0,
+                        "rotationTotal": 0.0,
+                        "size": [
+                            450.0,
+                            1350.0
+                        ],
+                        "scale": 0.0
+                    },
+                    "amplitude": {
+                        "color": [
+                            70,
+                            145,
+                            151,
+                            157
+                        ],
+                        "rotationDelta": 0.0,
+                        "rotationTotal": 0.0,
+                        "size": [
+                            0.0,
+                            -709.0908813476562
+                        ],
+                        "scale": 0.0
+                    }
+                },
+                {
+                    "base": {
+                        "color": [
+                            0,
+                            211,
+                            220,
+                            229
+                        ],
+                        "rotationDelta": -0.0,
+                        "rotationTotal": 0.0,
+                        "size": [
+                            450.0,
+                            1350.0
+                        ],
+                        "scale": 0.0
+                    },
+                    "amplitude": {
+                        "color": [
+                            0,
+                            142,
+                            149,
+                            155
+                        ],
+                        "rotationDelta": 0.0,
+                        "rotationTotal": 0.0,
+                        "size": [
+                            0.0,
+                            -710.0648803710938
+                        ],
+                        "scale": 0.0
+                    }
+                }
+            ],
+            "visuals": [
+                "gfx_wind_hl_atlas"
+            ],
+            "collBounds": {
+                "midPoint": [
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                "halfSize": [
+                    0.0,
+                    0.0,
+                    0.0
+                ]
+            },
+            "emitDist": {
+                "base": 1.0,
+                "amplitude": 0.0
+            },
+            "emitDistVariance": {
+                "base": 0.0,
+                "amplitude": 0.0
+            },
+            "sortOrder": 7,
+            "lightingFrac": 0,
+            "useItemClip": 0,
+            "fadeInfo": 0,
+            "randomSeed": 0
+        },
+        {
+            "type": "sprite_billboard",
+            "flags": 16777798,
+            "spawnLooping": {
+                "intervalMsec": 600,
+                "count": 2147483647
+            },
+            "spawnRange": {
+                "base": 0.0,
+                "amplitude": 5000.0
+            },
+            "fadeInRange": {
+                "base": 0.0,
+                "amplitude": 0.0
+            },
+            "fadeOutRange": {
+                "base": 0.0,
+                "amplitude": 0.0
+            },
+            "spawnFrustumCullRadius": 4000.0,
+            "spawnDelayMsec": {
+                "base": 0,
+                "amplitude": 0
+            },
+            "lifeSpanMsec": {
+                "base": 3000,
+                "amplitude": 0
+            },
+            "spawnOrigin": [
+                {
+                    "base": -60.0,
+                    "amplitude": 140.0
+                },
+                {
+                    "base": -2400.0,
+                    "amplitude": 3000.0
+                },
+                {
+                    "base": -1500.0,
+                    "amplitude": 3000.0
+                }
+            ],
+            "spawnOffsetRadius": {
+                "base": 500.0,
+                "amplitude": 500.0
+            },
+            "spawnOffsetHeight": {
+                "base": 0.0,
+                "amplitude": 0.0
+            },
+            "spawnAngles": [
+                {
+                    "base": 0.0,
+                    "amplitude": 0.0
+                },
+                {
+                    "base": 0.0,
+                    "amplitude": 0.0
+                },
+                {
+                    "base": 0.0,
+                    "amplitude": 0.0
+                }
+            ],
+            "angularVelocity": [
+                {
+                    "base": 0.0,
+                    "amplitude": 0.0
+                },
+                {
+                    "base": 0.0,
+                    "amplitude": 0.0
+                },
+                {
+                    "base": 0.0,
+                    "amplitude": 0.0
+                }
+            ],
+            "initialRotation": {
+                "base": 0.0,
+                "amplitude": 0.0
+            },
+            "gravity": {
+                "base": 0.0,
+                "amplitude": 0.0
+            },
+            "reflectionFactor": {
+                "base": 1.0,
+                "amplitude": 0.0
+            },
+            "atlas": {
+                "behavior": 0,
+                "index": 0,
+                "fps": 0,
+                "loopCount": 1,
+                "colIndexBits": 0,
+                "rowIndexBits": 0,
+                "entryCount": 1
+            },
+            "velSamples": [
+                {
+                    "local": {
+                        "velocity": {
+                            "base": [
+                                -0.06000000238418579,
+                                0.5,
+                                0.02500000037252903
+                            ],
+                            "amplitude": [
+                                0.030430562794208527,
+                                -0.2488040030002594,
+                                -0.019617199897766113
+                            ]
+                        },
+                        "totalDelta": {
+                            "base": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "amplitude": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ]
+                        }
+                    },
+                    "world": {
+                        "velocity": {
+                            "base": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "amplitude": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ]
+                        },
+                        "totalDelta": {
+                            "base": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "amplitude": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ]
+                        }
+                    }
+                },
+                {
+                    "local": {
+                        "velocity": {
+                            "base": [
+                                -0.06000000238418579,
+                                0.5,
+                                0.02500000037252903
+                            ],
+                            "amplitude": [
+                                0.029282281175255775,
+                                -0.2488040030002594,
+                                -0.019138749688863754
+                            ]
+                        },
+                        "totalDelta": {
+                            "base": [
+                                -0.06000000238418579,
+                                0.5,
+                                0.02500000037252903
+                            ],
+                            "amplitude": [
+                                0.029856421053409576,
+                                -0.2488040030002594,
+                                -0.019377974793314934
+                            ]
+                        }
+                    },
+                    "world": {
+                        "velocity": {
+                            "base": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "amplitude": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ]
+                        },
+                        "totalDelta": {
+                            "base": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "amplitude": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ]
+                        }
+                    }
+                }
+            ],
+            "visSamples": [
+                {
+                    "base": {
+                        "color": [
+                            0,
+                            225,
+                            235,
+                            245
+                        ],
+                        "rotationDelta": -9.34997842705343e-06,
+                        "rotationTotal": 0.0,
+                        "size": [
+                            1350.0,
+                            1350.0
+                        ],
+                        "scale": 0.0
+                    },
+                    "amplitude": {
+                        "color": [
+                            0,
+                            225,
+                            235,
+                            245
+                        ],
+                        "rotationDelta": 1.869995685410686e-05,
+                        "rotationTotal": 0.0,
+                        "size": [
+                            0.0,
+                            0.0
+                        ],
+                        "scale": 0.0
+                    }
+                },
+                {
+                    "base": {
+                        "color": [
+                            42,
+                            225,
+                            235,
+                            245
+                        ],
+                        "rotationDelta": -9.34997842705343e-06,
+                        "rotationTotal": -9.34997842705343e-06,
+                        "size": [
+                            1350.0,
+                            1350.0
+                        ],
+                        "scale": 0.0
+                    },
+                    "amplitude": {
+                        "color": [
+                            42,
+                            225,
+                            235,
+                            245
+                        ],
+                        "rotationDelta": 1.869995685410686e-05,
+                        "rotationTotal": 1.869995685410686e-05,
+                        "size": [
+                            0.0,
+                            0.0
+                        ],
+                        "scale": 0.0
+                    }
+                },
+                {
+                    "base": {
+                        "color": [
+                            85,
+                            224,
+                            234,
+                            244
+                        ],
+                        "rotationDelta": -9.34997842705343e-06,
+                        "rotationTotal": -1.869995685410686e-05,
+                        "size": [
+                            1350.0,
+                            1350.0
+                        ],
+                        "scale": 0.0
+                    },
+                    "amplitude": {
+                        "color": [
+                            85,
+                            224,
+                            234,
+                            244
+                        ],
+                        "rotationDelta": 1.869995685410686e-05,
+                        "rotationTotal": 3.739991370821372e-05,
+                        "size": [
+                            0.0,
+                            0.0
+                        ],
+                        "scale": 0.0
+                    }
+                },
+                {
+                    "base": {
+                        "color": [
+                            126,
+                            224,
+                            234,
+                            244
+                        ],
+                        "rotationDelta": -9.34997842705343e-06,
+                        "rotationTotal": -2.8049935281160288e-05,
+                        "size": [
+                            1350.0,
+                            1350.0
+                        ],
+                        "scale": 0.0
+                    },
+                    "amplitude": {
+                        "color": [
+                            126,
+                            224,
+                            234,
+                            244
+                        ],
+                        "rotationDelta": 1.869995685410686e-05,
+                        "rotationTotal": 5.6099870562320575e-05,
+                        "size": [
+                            0.0,
+                            0.0
+                        ],
+                        "scale": 0.0
+                    }
+                },
+                {
+                    "base": {
+                        "color": [
+                            168,
+                            223,
+                            233,
+                            242
+                        ],
+                        "rotationDelta": -9.34997842705343e-06,
+                        "rotationTotal": -3.739991370821372e-05,
+                        "size": [
+                            1350.0,
+                            1350.0
+                        ],
+                        "scale": 0.0
+                    },
+                    "amplitude": {
+                        "color": [
+                            168,
+                            223,
+                            233,
+                            242
+                        ],
+                        "rotationDelta": 1.869995685410686e-05,
+                        "rotationTotal": 7.479982741642743e-05,
+                        "size": [
+                            0.0,
+                            0.0
+                        ],
+                        "scale": 0.0
+                    }
+                },
+                {
+                    "base": {
+                        "color": [
+                            210,
+                            223,
+                            233,
+                            242
+                        ],
+                        "rotationDelta": -9.34997842705343e-06,
+                        "rotationTotal": -4.674989031627774e-05,
+                        "size": [
+                            1350.0,
+                            1350.0
+                        ],
+                        "scale": 0.0
+                    },
+                    "amplitude": {
+                        "color": [
+                            210,
+                            223,
+                            233,
+                            242
+                        ],
+                        "rotationDelta": 1.869995685410686e-05,
+                        "rotationTotal": 9.349978063255548e-05,
+                        "size": [
+                            0.0,
+                            0.0
+                        ],
+                        "scale": 0.0
+                    }
+                },
+                {
+                    "base": {
+                        "color": [
+                            208,
+                            222,
+                            232,
+                            241
+                        ],
+                        "rotationDelta": -9.34997842705343e-06,
+                        "rotationTotal": -5.609986692434177e-05,
+                        "size": [
+                            1350.0,
+                            1350.0
+                        ],
+                        "scale": 0.0
+                    },
+                    "amplitude": {
+                        "color": [
+                            208,
+                            222,
+                            232,
+                            241
+                        ],
+                        "rotationDelta": 1.869995685410686e-05,
+                        "rotationTotal": 0.00011219973384868354,
+                        "size": [
+                            0.0,
+                            0.0
+                        ],
+                        "scale": 0.0
+                    }
+                },
+                {
+                    "base": {
+                        "color": [
+                            208,
+                            222,
+                            232,
+                            241
+                        ],
+                        "rotationDelta": -9.34997842705343e-06,
+                        "rotationTotal": -6.54498435324058e-05,
+                        "size": [
+                            1350.0,
+                            1350.0
+                        ],
+                        "scale": 0.0
+                    },
+                    "amplitude": {
+                        "color": [
+                            208,
+                            222,
+                            232,
+                            241
+                        ],
+                        "rotationDelta": 1.869995685410686e-05,
+                        "rotationTotal": 0.0001308996870648116,
+                        "size": [
+                            0.0,
+                            0.0
+                        ],
+                        "scale": 0.0
+                    }
+                },
+                {
+                    "base": {
+                        "color": [
+                            208,
+                            221,
+                            230,
+                            240
+                        ],
+                        "rotationDelta": -9.34997842705343e-06,
+                        "rotationTotal": -7.479982014046982e-05,
+                        "size": [
+                            1350.0,
+                            1350.0
+                        ],
+                        "scale": 0.0
+                    },
+                    "amplitude": {
+                        "color": [
+                            208,
+                            221,
+                            230,
+                            240
+                        ],
+                        "rotationDelta": 1.869995685410686e-05,
+                        "rotationTotal": 0.00014959964028093964,
+                        "size": [
+                            0.0,
+                            0.0
+                        ],
+                        "scale": 0.0
+                    }
+                },
+                {
+                    "base": {
+                        "color": [
+                            208,
+                            221,
+                            230,
+                            240
+                        ],
+                        "rotationDelta": -9.34997842705343e-06,
+                        "rotationTotal": -8.414979674853384e-05,
+                        "size": [
+                            1350.0,
+                            1350.0
+                        ],
+                        "scale": 0.0
+                    },
+                    "amplitude": {
+                        "color": [
+                            208,
+                            221,
+                            230,
+                            240
+                        ],
+                        "rotationDelta": 1.869995685410686e-05,
+                        "rotationTotal": 0.0001682995934970677,
+                        "size": [
+                            0.0,
+                            0.0
+                        ],
+                        "scale": 0.0
+                    }
+                },
+                {
+                    "base": {
+                        "color": [
+                            208,
+                            220,
+                            229,
+                            239
+                        ],
+                        "rotationDelta": -9.34997842705343e-06,
+                        "rotationTotal": -9.349977335659787e-05,
+                        "size": [
+                            1350.0,
+                            1350.0
+                        ],
+                        "scale": 0.0
+                    },
+                    "amplitude": {
+                        "color": [
+                            208,
+                            220,
+                            229,
+                            239
+                        ],
+                        "rotationDelta": 1.869995685410686e-05,
+                        "rotationTotal": 0.00018699954671319574,
+                        "size": [
+                            0.0,
+                            0.0
+                        ],
+                        "scale": 0.0
+                    }
+                },
+                {
+                    "base": {
+                        "color": [
+                            206,
+                            220,
+                            229,
+                            239
+                        ],
+                        "rotationDelta": -9.34997842705343e-06,
+                        "rotationTotal": -0.0001028497499646619,
+                        "size": [
+                            1350.0,
+                            1350.0
+                        ],
+                        "scale": 0.0
+                    },
+                    "amplitude": {
+                        "color": [
+                            206,
+                            220,
+                            229,
+                            239
+                        ],
+                        "rotationDelta": 1.869995685410686e-05,
+                        "rotationTotal": 0.0002056994999293238,
+                        "size": [
+                            0.0,
+                            0.0
+                        ],
+                        "scale": 0.0
+                    }
+                },
+                {
+                    "base": {
+                        "color": [
+                            206,
+                            219,
+                            228,
+                            238
+                        ],
+                        "rotationDelta": -9.34997842705343e-06,
+                        "rotationTotal": -0.00011219972657272592,
+                        "size": [
+                            1350.0,
+                            1350.0
+                        ],
+                        "scale": 0.0
+                    },
+                    "amplitude": {
+                        "color": [
+                            206,
+                            219,
+                            228,
+                            238
+                        ],
+                        "rotationDelta": 1.869995685410686e-05,
+                        "rotationTotal": 0.00022439945314545184,
+                        "size": [
+                            0.0,
+                            0.0
+                        ],
+                        "scale": 0.0
+                    }
+                },
+                {
+                    "base": {
+                        "color": [
+                            206,
+                            219,
+                            228,
+                            238
+                        ],
+                        "rotationDelta": -9.34997842705343e-06,
+                        "rotationTotal": -0.00012154970318078995,
+                        "size": [
+                            1350.0,
+                            1350.0
+                        ],
+                        "scale": 0.0
+                    },
+                    "amplitude": {
+                        "color": [
+                            206,
+                            219,
+                            228,
+                            238
+                        ],
+                        "rotationDelta": 1.869995685410686e-05,
+                        "rotationTotal": 0.0002430994063615799,
+                        "size": [
+                            0.0,
+                            0.0
+                        ],
+                        "scale": 0.0
+                    }
+                },
+                {
+                    "base": {
+                        "color": [
+                            206,
+                            217,
+                            227,
+                            236
+                        ],
+                        "rotationDelta": -9.34997842705343e-06,
+                        "rotationTotal": -0.0001308996870648116,
+                        "size": [
+                            1350.0,
+                            1350.0
+                        ],
+                        "scale": 0.0
+                    },
+                    "amplitude": {
+                        "color": [
+                            206,
+                            217,
+                            227,
+                            236
+                        ],
+                        "rotationDelta": 1.869995685410686e-05,
+                        "rotationTotal": 0.0002617993741296232,
+                        "size": [
+                            0.0,
+                            0.0
+                        ],
+                        "scale": 0.0
+                    }
+                },
+                {
+                    "base": {
+                        "color": [
+                            206,
+                            217,
+                            227,
+                            236
+                        ],
+                        "rotationDelta": -9.34997842705343e-06,
+                        "rotationTotal": -0.00014024967094883323,
+                        "size": [
+                            1350.0,
+                            1350.0
+                        ],
+                        "scale": 0.0
+                    },
+                    "amplitude": {
+                        "color": [
+                            206,
+                            217,
+                            227,
+                            236
+                        ],
+                        "rotationDelta": 1.869995685410686e-05,
+                        "rotationTotal": 0.00028049934189766645,
+                        "size": [
+                            0.0,
+                            0.0
+                        ],
+                        "scale": 0.0
+                    }
+                },
+                {
+                    "base": {
+                        "color": [
+                            205,
+                            216,
+                            226,
+                            235
+                        ],
+                        "rotationDelta": -9.34997842705343e-06,
+                        "rotationTotal": -0.00014959965483285487,
+                        "size": [
+                            1350.0,
+                            1350.0
+                        ],
+                        "scale": 0.0
+                    },
+                    "amplitude": {
+                        "color": [
+                            205,
+                            216,
+                            226,
+                            235
+                        ],
+                        "rotationDelta": 1.869995685410686e-05,
+                        "rotationTotal": 0.00029919930966570973,
+                        "size": [
+                            0.0,
+                            0.0
+                        ],
+                        "scale": 0.0
+                    }
+                },
+                {
+                    "base": {
+                        "color": [
+                            205,
+                            216,
+                            226,
+                            235
+                        ],
+                        "rotationDelta": -9.34997842705343e-06,
+                        "rotationTotal": -0.0001589496387168765,
+                        "size": [
+                            1350.0,
+                            1350.0
+                        ],
+                        "scale": 0.0
+                    },
+                    "amplitude": {
+                        "color": [
+                            205,
+                            216,
+                            226,
+                            235
+                        ],
+                        "rotationDelta": 1.869995685410686e-05,
+                        "rotationTotal": 0.000317899277433753,
+                        "size": [
+                            0.0,
+                            0.0
+                        ],
+                        "scale": 0.0
+                    }
+                },
+                {
+                    "base": {
+                        "color": [
+                            205,
+                            215,
+                            225,
+                            234
+                        ],
+                        "rotationDelta": -9.34997842705343e-06,
+                        "rotationTotal": -0.00016829962260089815,
+                        "size": [
+                            1350.0,
+                            1350.0
+                        ],
+                        "scale": 0.0
+                    },
+                    "amplitude": {
+                        "color": [
+                            205,
+                            215,
+                            225,
+                            234
+                        ],
+                        "rotationDelta": 1.869995685410686e-05,
+                        "rotationTotal": 0.0003365992452017963,
+                        "size": [
+                            0.0,
+                            0.0
+                        ],
+                        "scale": 0.0
+                    }
+                },
+                {
+                    "base": {
+                        "color": [
+                            205,
+                            215,
+                            225,
+                            234
+                        ],
+                        "rotationDelta": -9.34997842705343e-06,
+                        "rotationTotal": -0.0001776496064849198,
+                        "size": [
+                            1350.0,
+                            1350.0
+                        ],
+                        "scale": 0.0
+                    },
+                    "amplitude": {
+                        "color": [
+                            205,
+                            215,
+                            225,
+                            234
+                        ],
+                        "rotationDelta": 1.869995685410686e-05,
+                        "rotationTotal": 0.0003552992129698396,
+                        "size": [
+                            0.0,
+                            0.0
+                        ],
+                        "scale": 0.0
+                    }
+                },
+                {
+                    "base": {
+                        "color": [
+                            205,
+                            215,
+                            225,
+                            234
+                        ],
+                        "rotationDelta": -9.34997842705343e-06,
+                        "rotationTotal": -0.00018699959036894143,
+                        "size": [
+                            1350.0,
+                            1350.0
+                        ],
+                        "scale": 0.0
+                    },
+                    "amplitude": {
+                        "color": [
+                            205,
+                            215,
+                            225,
+                            234
+                        ],
+                        "rotationDelta": 1.869995685410686e-05,
+                        "rotationTotal": 0.00037399918073788285,
+                        "size": [
+                            0.0,
+                            0.0
+                        ],
+                        "scale": 0.0
+                    }
+                },
+                {
+                    "base": {
+                        "color": [
+                            203,
+                            214,
+                            223,
+                            233
+                        ],
+                        "rotationDelta": -9.34997842705343e-06,
+                        "rotationTotal": -0.00019634957425296307,
+                        "size": [
+                            1350.0,
+                            1350.0
+                        ],
+                        "scale": 0.0
+                    },
+                    "amplitude": {
+                        "color": [
+                            203,
+                            214,
+                            223,
+                            233
+                        ],
+                        "rotationDelta": 1.869995685410686e-05,
+                        "rotationTotal": 0.00039269914850592613,
+                        "size": [
+                            0.0,
+                            0.0
+                        ],
+                        "scale": 0.0
+                    }
+                },
+                {
+                    "base": {
+                        "color": [
+                            203,
+                            214,
+                            223,
+                            233
+                        ],
+                        "rotationDelta": -9.34997842705343e-06,
+                        "rotationTotal": -0.0002056995581369847,
+                        "size": [
+                            1350.0,
+                            1350.0
+                        ],
+                        "scale": 0.0
+                    },
+                    "amplitude": {
+                        "color": [
+                            203,
+                            214,
+                            223,
+                            233
+                        ],
+                        "rotationDelta": 1.869995685410686e-05,
+                        "rotationTotal": 0.0004113991162739694,
+                        "size": [
+                            0.0,
+                            0.0
+                        ],
+                        "scale": 0.0
+                    }
+                },
+                {
+                    "base": {
+                        "color": [
+                            203,
+                            213,
+                            222,
+                            232
+                        ],
+                        "rotationDelta": -9.34997842705343e-06,
+                        "rotationTotal": -0.00021504954202100635,
+                        "size": [
+                            1350.0,
+                            1350.0
+                        ],
+                        "scale": 0.0
+                    },
+                    "amplitude": {
+                        "color": [
+                            203,
+                            213,
+                            222,
+                            232
+                        ],
+                        "rotationDelta": 1.869995685410686e-05,
+                        "rotationTotal": 0.0004300990840420127,
+                        "size": [
+                            0.0,
+                            0.0
+                        ],
+                        "scale": 0.0
+                    }
+                },
+                {
+                    "base": {
+                        "color": [
+                            200,
+                            213,
+                            222,
+                            232
+                        ],
+                        "rotationDelta": -9.34997842705343e-06,
+                        "rotationTotal": -0.00022439952590502799,
+                        "size": [
+                            1350.0,
+                            1350.0
+                        ],
+                        "scale": 0.0
+                    },
+                    "amplitude": {
+                        "color": [
+                            200,
+                            213,
+                            222,
+                            232
+                        ],
+                        "rotationDelta": 1.869995685410686e-05,
+                        "rotationTotal": 0.00044879905181005597,
+                        "size": [
+                            0.0,
+                            0.0
+                        ],
+                        "scale": 0.0
+                    }
+                },
+                {
+                    "base": {
+                        "color": [
+                            150,
+                            212,
+                            221,
+                            230
+                        ],
+                        "rotationDelta": -9.34997842705343e-06,
+                        "rotationTotal": -0.00023374950978904963,
+                        "size": [
+                            1350.0,
+                            1350.0
+                        ],
+                        "scale": 0.0
+                    },
+                    "amplitude": {
+                        "color": [
+                            150,
+                            212,
+                            221,
+                            230
+                        ],
+                        "rotationDelta": 1.869995685410686e-05,
+                        "rotationTotal": 0.00046749901957809925,
+                        "size": [
+                            0.0,
+                            0.0
+                        ],
+                        "scale": 0.0
+                    }
+                },
+                {
+                    "base": {
+                        "color": [
+                            99,
+                            211,
+                            220,
+                            229
+                        ],
+                        "rotationDelta": -9.34997842705343e-06,
+                        "rotationTotal": -0.00024309949367307127,
+                        "size": [
+                            1350.0,
+                            1350.0
+                        ],
+                        "scale": 0.0
+                    },
+                    "amplitude": {
+                        "color": [
+                            99,
+                            211,
+                            220,
+                            229
+                        ],
+                        "rotationDelta": 1.869995685410686e-05,
+                        "rotationTotal": 0.00048619898734614253,
+                        "size": [
+                            0.0,
+                            0.0
+                        ],
+                        "scale": 0.0
+                    }
+                },
+                {
+                    "base": {
+                        "color": [
+                            50,
+                            210,
+                            219,
+                            228
+                        ],
+                        "rotationDelta": -9.34997842705343e-06,
+                        "rotationTotal": -0.0002524494775570929,
+                        "size": [
+                            1350.0,
+                            1350.0
+                        ],
+                        "scale": 0.0
+                    },
+                    "amplitude": {
+                        "color": [
+                            50,
+                            210,
+                            219,
+                            228
+                        ],
+                        "rotationDelta": 1.869995685410686e-05,
+                        "rotationTotal": 0.0005048989551141858,
+                        "size": [
+                            0.0,
+                            0.0
+                        ],
+                        "scale": 0.0
+                    }
+                },
+                {
+                    "base": {
+                        "color": [
+                            0,
+                            210,
+                            219,
+                            228
+                        ],
+                        "rotationDelta": -9.34997842705343e-06,
+                        "rotationTotal": -0.00026179946144111454,
+                        "size": [
+                            1350.0,
+                            1350.0
+                        ],
+                        "scale": 0.0
+                    },
+                    "amplitude": {
+                        "color": [
+                            0,
+                            210,
+                            219,
+                            228
+                        ],
+                        "rotationDelta": 1.869995685410686e-05,
+                        "rotationTotal": 0.0005235989228822291,
+                        "size": [
+                            0.0,
+                            0.0
+                        ],
+                        "scale": 0.0
+                    }
+                }
+            ],
+            "visuals": [
+                "gfx_snow_mist_z80"
+            ],
+            "collBounds": {
+                "midPoint": [
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                "halfSize": [
+                    0.0,
+                    0.0,
+                    0.0
+                ]
+            },
+            "emitDist": {
+                "base": 1.0,
+                "amplitude": 0.0
+            },
+            "emitDistVariance": {
+                "base": 0.0,
+                "amplitude": 0.0
+            },
+            "sortOrder": 6,
+            "lightingFrac": 0,
+            "useItemClip": 0,
+            "fadeInfo": 0,
+            "randomSeed": 0
+        }
+    ],
+    "oneShot": [],
+    "emission": []
+}
