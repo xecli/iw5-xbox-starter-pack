@@ -208,7 +208,7 @@ Known limits
 Get help
 --------
 - Discord: ask in #help on the XeCLI Discord:
-  https://discord.gg/7fyndzCjkk
+  https://discord.gg/ANHJMytHd7
 - GitHub Issues:
   https://github.com/xecli/iw5-xbox-starter-pack/issues
 - First checks:

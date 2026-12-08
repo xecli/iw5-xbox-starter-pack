@@ -140,4 +140,4 @@ its `init()`, as Plutonium does; both are optional. Scripts run on the console t
 - A script that calls a function the game does not have stops the map start with the game's error. The last
   `loading script` line of `codxe.log` names the script.
 
-If you are stuck, ask in `#help` on the [XeCLI Discord](https://discord.gg/7fyndzCjkk).
+If you are stuck, ask in `#help` on the [XeCLI Discord](https://discord.gg/ANHJMytHd7).
