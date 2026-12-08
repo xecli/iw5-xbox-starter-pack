@@ -1,0 +1,4 @@
+techniqueset,,2d
+material,hud_icon_cx_wpnicon
+weapon,iw5_cxicon_mp
+scriptfile,scripts/cx_wpnicon

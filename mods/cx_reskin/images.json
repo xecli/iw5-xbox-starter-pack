@@ -1,0 +1,199 @@
+{
+ "sandman_delta_upperbody_col": {
+  "team": "allies",
+  "size": [
+   1024,
+   1024
+  ]
+ },
+ "sandman_delta_lowerbody_col": {
+  "team": "allies",
+  "size": [
+   1024,
+   1024
+  ]
+ },
+ "sandman_delta_arms_col": {
+  "team": "allies",
+  "size": [
+   1024,
+   1024
+  ]
+ },
+ "sandman_delta_loadout_col": {
+  "team": "allies",
+  "size": [
+   1024,
+   1024
+  ]
+ },
+ "~sandman_delta_upperbody_spc-~0a8d32b3": {
+  "team": "allies",
+  "size": [
+   512,
+   512
+  ]
+ },
+ "delta_headgear_b_col": {
+  "team": "allies",
+  "size": [
+   512,
+   512
+  ]
+ },
+ "delta_headgear_d_col": {
+  "team": "allies",
+  "size": [
+   512,
+   512
+  ]
+ },
+ "delta_head_b_col": {
+  "team": "allies",
+  "size": [
+   512,
+   512
+  ]
+ },
+ "viewmodel_delta_glove_col": {
+  "team": "allies",
+  "size": [
+   1024,
+   1024
+  ]
+ },
+ "viewmodel_delta_sleeve_col": {
+  "team": "allies",
+  "size": [
+   1024,
+   1024
+  ]
+ },
+ "russian_military_upper_body_a_col": {
+  "team": "axis",
+  "size": [
+   2048,
+   1024
+  ]
+ },
+ "russian_military_lower_body_a_col": {
+  "team": "axis",
+  "size": [
+   1024,
+   1024
+  ]
+ },
+ "russian_military_hands_a_col": {
+  "team": "axis",
+  "size": [
+   512,
+   512
+  ]
+ },
+ "russian_military_leatherboots_a_col": {
+  "team": "axis",
+  "size": [
+   512,
+   512
+  ]
+ },
+ "russian_military_head_d_col": {
+  "team": "axis",
+  "size": [
+   1024,
+   1024
+  ]
+ },
+ "russian_military_lmg_a_col": {
+  "team": "axis",
+  "size": [
+   1024,
+   512
+  ]
+ },
+ "russian_military_rpg_a_col": {
+  "team": "axis",
+  "size": [
+   1024,
+   512
+  ]
+ },
+ "~russian_military_upper_body_~7188456d": {
+  "team": "axis",
+  "size": [
+   1024,
+   512
+  ]
+ },
+ "russian_military_head_a_col": {
+  "team": "axis",
+  "size": [
+   512,
+   512
+  ]
+ },
+ "russian_military_headgear_a_col": {
+  "team": "axis",
+  "size": [
+   512,
+   512
+  ]
+ },
+ "russian_military_headgear_g_col": {
+  "team": "axis",
+  "size": [
+   512,
+   512
+  ]
+ },
+ "henchmen_eye_a_col": {
+  "team": "axis",
+  "size": [
+   128,
+   128
+  ]
+ },
+ "viewmodel_rissian_glove_col": {
+  "team": "axis",
+  "size": [
+   1024,
+   1024
+  ]
+ },
+ "viewmodel_russian_sleeve_col_a": {
+  "team": "axis",
+  "size": [
+   1024,
+   1024
+  ]
+ },
+ "~viewmodel_delta_glove_spc-rg~bc20b282": {
+  "team": "allies",
+  "size": [
+   1024,
+   1024
+  ]
+ },
+ "~viewmodel_rissian_glove_spc-~6a69ac74": {
+  "team": "axis",
+  "size": [
+   1024,
+   1024
+  ]
+ },
+ "russian_military_smg_a_col": {
+  "team": "axis",
+  "size": [
+   1024,
+   512
+  ]
+ },
+ "russian_military_assault_a_col": {
+  "team": "axis",
+  "size": [
+   1024,
+   512
+  ]
+ },
+  "viewmodel_delta_alpha_col": {"team": "allies", "size": [256, 256]}
+}

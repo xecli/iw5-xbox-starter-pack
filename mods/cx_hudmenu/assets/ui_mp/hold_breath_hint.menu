@@ -1,0 +1,21 @@
+{
+    menuDef
+    {
+        name                        "hold_breath_hint"
+        rect                        0 -130 0 0 2 2
+        priority                    64
+        visible                     when((!adsjavelin() && FUNC_63() && FUNC_69() && FUNC_77() && FUNC_89()));
+        itemDef
+        {
+            name                        "chRect"
+            rect                        0 0 0 0 0 0
+            decoration                  
+            type                        8
+            dataType                    0
+            visible                     1
+            ownerdraw                   71
+            textscale                   0.375
+            textstyle                   3
+        }
+    }
+}

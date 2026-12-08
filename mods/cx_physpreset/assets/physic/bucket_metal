@@ -1,0 +1,1 @@
+PHYSIC\mass\1\bounce\0.9\friction\0.1\isFrictionInfinity\0\bulletForceScale\30\explosiveForceScale\10\sndAliasPrefix\physics_metal\piecesSpreadFraction\0\piecesUpwardVelocity\0\minMomentum\250\maxMomentum\250\minPitch\1\maxPitch\1\volumeType\linear\pitchType\linear\tempDefaultToCylinder\0\perSurfaceSndAlias\0

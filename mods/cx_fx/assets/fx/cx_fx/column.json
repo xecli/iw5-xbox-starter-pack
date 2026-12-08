@@ -1,0 +1,354 @@
+{
+    "_type": "fx",
+    "_version": 1,
+    "_game": "iw5xenon",
+    "flags": 1,
+    "msecLoopingLife": 8000,
+    "occlusionQueryDepthBias": 0.0,
+    "occlusionQueryFadeIn": 0,
+    "occlusionQueryFadeOut": 0,
+    "occlusionQueryScaleRange": {
+        "base": 0.0,
+        "amplitude": 0.0
+    },
+    "looping": [
+        {
+            "type": "sprite_billboard",
+            "flags": 66,
+            "spawnLooping": {
+                "intervalMsec": 50,
+                "count": 160
+            },
+            "spawnRange": {
+                "base": 0.0,
+                "amplitude": 0.0
+            },
+            "fadeInRange": {
+                "base": 0.0,
+                "amplitude": 0.0
+            },
+            "fadeOutRange": {
+                "base": 0.0,
+                "amplitude": 0.0
+            },
+            "spawnFrustumCullRadius": 0.0,
+            "spawnDelayMsec": {
+                "base": 0,
+                "amplitude": 0
+            },
+            "lifeSpanMsec": {
+                "base": 1500,
+                "amplitude": 500
+            },
+            "spawnOrigin": [
+                {
+                    "base": -12.0,
+                    "amplitude": 24.0
+                },
+                {
+                    "base": -12.0,
+                    "amplitude": 24.0
+                },
+                {
+                    "base": 0.0,
+                    "amplitude": 320.0
+                }
+            ],
+            "spawnOffsetRadius": {
+                "base": 0.0,
+                "amplitude": 0.0
+            },
+            "spawnOffsetHeight": {
+                "base": 0.0,
+                "amplitude": 0.0
+            },
+            "spawnAngles": [
+                {
+                    "base": 0.0,
+                    "amplitude": 0.0
+                },
+                {
+                    "base": 0.0,
+                    "amplitude": 0.0
+                },
+                {
+                    "base": 0.0,
+                    "amplitude": 0.0
+                }
+            ],
+            "angularVelocity": [
+                {
+                    "base": 0.0,
+                    "amplitude": 0.0
+                },
+                {
+                    "base": 0.0,
+                    "amplitude": 0.0
+                },
+                {
+                    "base": 0.0,
+                    "amplitude": 0.0
+                }
+            ],
+            "initialRotation": {
+                "base": -3.1415927410125732,
+                "amplitude": 6.2831854820251465
+            },
+            "gravity": {
+                "base": 0.0,
+                "amplitude": 0.0
+            },
+            "reflectionFactor": {
+                "base": 1.0,
+                "amplitude": 0.0
+            },
+            "atlas": {
+                "behavior": 1,
+                "index": 0,
+                "fps": 0,
+                "loopCount": 0,
+                "colIndexBits": 3,
+                "rowIndexBits": 2,
+                "entryCount": 32
+            },
+            "velSamples": [
+                {
+                    "local": {
+                        "velocity": {
+                            "base": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "amplitude": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ]
+                        },
+                        "totalDelta": {
+                            "base": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "amplitude": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ]
+                        }
+                    },
+                    "world": {
+                        "velocity": {
+                            "base": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "amplitude": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ]
+                        },
+                        "totalDelta": {
+                            "base": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "amplitude": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ]
+                        }
+                    }
+                },
+                {
+                    "local": {
+                        "velocity": {
+                            "base": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "amplitude": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ]
+                        },
+                        "totalDelta": {
+                            "base": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "amplitude": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ]
+                        }
+                    },
+                    "world": {
+                        "velocity": {
+                            "base": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "amplitude": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ]
+                        },
+                        "totalDelta": {
+                            "base": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "amplitude": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ]
+                        }
+                    }
+                }
+            ],
+            "visSamples": [
+                {
+                    "base": {
+                        "color": [
+                            0,
+                            255,
+                            200,
+                            0
+                        ],
+                        "rotationDelta": 0.0,
+                        "rotationTotal": 0.0,
+                        "size": [
+                            20.0,
+                            20.0
+                        ],
+                        "scale": 0.0
+                    },
+                    "amplitude": {
+                        "color": [
+                            0,
+                            0,
+                            0,
+                            0
+                        ],
+                        "rotationDelta": 0.0,
+                        "rotationTotal": 0.0,
+                        "size": [
+                            5.0,
+                            5.0
+                        ],
+                        "scale": 0.0
+                    }
+                },
+                {
+                    "base": {
+                        "color": [
+                            230,
+                            255,
+                            200,
+                            0
+                        ],
+                        "rotationDelta": 0.0,
+                        "rotationTotal": 0.0,
+                        "size": [
+                            40.0,
+                            40.0
+                        ],
+                        "scale": 0.0
+                    },
+                    "amplitude": {
+                        "color": [
+                            0,
+                            0,
+                            0,
+                            0
+                        ],
+                        "rotationDelta": 0.0,
+                        "rotationTotal": 0.0,
+                        "size": [
+                            10.0,
+                            10.0
+                        ],
+                        "scale": 0.0
+                    }
+                },
+                {
+                    "base": {
+                        "color": [
+                            0,
+                            255,
+                            200,
+                            0
+                        ],
+                        "rotationDelta": 0.0,
+                        "rotationTotal": 0.0,
+                        "size": [
+                            60.0,
+                            60.0
+                        ],
+                        "scale": 0.0
+                    },
+                    "amplitude": {
+                        "color": [
+                            0,
+                            0,
+                            0,
+                            0
+                        ],
+                        "rotationDelta": 0.0,
+                        "rotationTotal": 0.0,
+                        "size": [
+                            15.0,
+                            15.0
+                        ],
+                        "scale": 0.0
+                    }
+                }
+            ],
+            "visuals": [
+                "gfx_smk_white_atlas"
+            ],
+            "collBounds": {
+                "midPoint": [
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                "halfSize": [
+                    0.0,
+                    0.0,
+                    0.0
+                ]
+            },
+            "emitDist": {
+                "base": 1.0,
+                "amplitude": 0.0
+            },
+            "emitDistVariance": {
+                "base": 0.0,
+                "amplitude": 0.0
+            },
+            "sortOrder": 0,
+            "lightingFrac": 0,
+            "useItemClip": 0,
+            "fadeInfo": 0,
+            "randomSeed": 0
+        }
+    ],
+    "oneShot": [],
+    "emission": []
+}

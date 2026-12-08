@@ -1,0 +1,9 @@
+{
+    menuDef
+    {
+        name                        "xpbar_hd"
+        rect                        0 0 640 480 8 8
+        priority                    64
+        visible                     when((0 > 1));
+    }
+}

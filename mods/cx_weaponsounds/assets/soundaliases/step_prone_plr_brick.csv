@@ -1,0 +1,2 @@
+name,subtitle,secondary,chain,mixer_group,language_variant,file,sequence,vol_min,vol_max,vol_mod,pitch_min,pitch_max,dist_min,dist_max,velocity_min,flags,master_priority,master_percentage,slave_percentage,probability,lfe_percentage,center_percentage,start_delay,volume_falloff_curve,envelop_min,envelop_max,envelop_percentage,speaker_map,file_group,file_exists
+step_prone_plr_brick,,,,,english,cx_weaponsounds/tick,0,0.2,0.4,20,0.8,1.1,60,120,0,0x00002c80,50,0,0.85,1,0,0,0,cx_weaponsounds_curve,0,0,0,,,

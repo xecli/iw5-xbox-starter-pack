@@ -1,0 +1,2 @@
+soundcurve,cx_menumusic_curve
+sound,music_mainmenu_mp

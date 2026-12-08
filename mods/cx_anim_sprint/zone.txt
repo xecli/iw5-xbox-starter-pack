@@ -1,0 +1,7 @@
+xanim,pb_sprint
+xanim,pb_sprint_assault
+xanim,pb_sprint_smg
+xanim,pb_sprint_lmg
+xanim,pb_sprint_sniper
+xanim,pb_sprint_shotgun
+xanim,pb_sprint_pistol

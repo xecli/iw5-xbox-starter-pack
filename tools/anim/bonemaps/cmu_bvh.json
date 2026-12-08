@@ -1,0 +1,29 @@
+{
+ "about": "CMU motion capture, BVH of the 2010 MotionBuilder-friendly release by Bruce Hahne (cgspeed). LowerBack/Spine/Spine1 are the low, middle and chest spine joints; Neck1, LHipJoint/RHipJoint and the single finger joints are not used.",
+ "strip_prefix": false,
+ "bones": {
+  "Hips": "j_mainroot",
+  "Spine": "j_spineupper",
+  "Spine1": "j_spine4",
+  "Neck": "j_neck",
+  "Head": "j_head",
+  "LeftShoulder": "j_clavicle_le",
+  "LeftArm": "j_shoulder_le",
+  "LeftForeArm": "j_elbow_le",
+  "LeftHand": "j_wrist_le",
+  "LeftUpLeg": "j_hip_le",
+  "LeftLeg": "j_knee_le",
+  "LeftFoot": "j_ankle_le",
+  "LeftToeBase": "j_ball_le",
+  "RightShoulder": "j_clavicle_ri",
+  "RightArm": "j_shoulder_ri",
+  "RightForeArm": "j_elbow_ri",
+  "RightHand": "j_wrist_ri",
+  "RightUpLeg": "j_hip_ri",
+  "RightLeg": "j_knee_ri",
+  "RightFoot": "j_ankle_ri",
+  "RightToeBase": "j_ball_ri",
+  "LowerBack": "j_spinelower"
+ },
+ "floor": "clip"
+}

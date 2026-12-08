@@ -1,0 +1,2 @@
+fx,cx_fx/column
+scriptfile,scripts/cx_fx

@@ -1,0 +1,917 @@
+{
+    menuDef
+    {
+        name                        "killstreaks_hd"
+        rect                        0 0 640 480 10 10
+        priority                    64
+        visible                     when((FUNC_91() && !FUNC_84() && FUNC_77() && FUNC_69() && FUNC_80() && dvarint(scr_game_hardpoints)));
+        itemDef
+        {
+            rect                        -14.666667 -66.66667 13.333334 6.666667 10 10
+            style                       3
+            decoration                  
+            visible                     when(((FUNC_256() > 0) && (FUNC_257() < 1)));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            background                  "hud_killstreak_bar_empty"
+        }
+        itemDef
+        {
+            rect                        -14.666667 -66.66667 13.333334 6.666667 10 10
+            style                       3
+            decoration                  
+            visible                     when(((FUNC_257() > 0) && (FUNC_256() > 0)));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            background                  "hud_killstreak_bar_full"
+        }
+        itemDef
+        {
+            rect                        -14.666667 -72.00001 13.333334 6.666667 10 10
+            style                       3
+            decoration                  
+            visible                     when(((FUNC_256() > 1) && (FUNC_257() < 2)));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            background                  "hud_killstreak_bar_empty"
+        }
+        itemDef
+        {
+            rect                        -14.666667 -72.00001 13.333334 6.666667 10 10
+            style                       3
+            decoration                  
+            visible                     when(((FUNC_257() > 1) && (FUNC_256() > 1)));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            background                  "hud_killstreak_bar_full"
+        }
+        itemDef
+        {
+            rect                        -14.666667 -77.333336 13.333334 6.666667 10 10
+            style                       3
+            decoration                  
+            visible                     when(((FUNC_256() > 2) && (FUNC_257() < 3)));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            background                  "hud_killstreak_bar_empty"
+        }
+        itemDef
+        {
+            rect                        -14.666667 -77.333336 13.333334 6.666667 10 10
+            style                       3
+            decoration                  
+            visible                     when(((FUNC_257() > 2) && (FUNC_256() > 2)));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            background                  "hud_killstreak_bar_full"
+        }
+        itemDef
+        {
+            rect                        -14.666667 -82.66667 13.333334 6.666667 10 10
+            style                       3
+            decoration                  
+            visible                     when(((FUNC_256() > 3) && (FUNC_257() < 4)));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            background                  "hud_killstreak_bar_empty"
+        }
+        itemDef
+        {
+            rect                        -14.666667 -82.66667 13.333334 6.666667 10 10
+            style                       3
+            decoration                  
+            visible                     when(((FUNC_257() > 3) && (FUNC_256() > 3)));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            background                  "hud_killstreak_bar_full"
+        }
+        itemDef
+        {
+            rect                        -14.666667 -88.00001 13.333334 6.666667 10 10
+            style                       3
+            decoration                  
+            visible                     when(((FUNC_256() > 4) && (FUNC_257() < 5)));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            background                  "hud_killstreak_bar_empty"
+        }
+        itemDef
+        {
+            rect                        -14.666667 -88.00001 13.333334 6.666667 10 10
+            style                       3
+            decoration                  
+            visible                     when(((FUNC_257() > 4) && (FUNC_256() > 4)));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            background                  "hud_killstreak_bar_full"
+        }
+        itemDef
+        {
+            rect                        -14.666667 -93.333336 13.333334 6.666667 10 10
+            style                       3
+            decoration                  
+            visible                     when(((FUNC_256() > 5) && (FUNC_257() < 6)));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            background                  "hud_killstreak_bar_empty"
+        }
+        itemDef
+        {
+            rect                        -14.666667 -93.333336 13.333334 6.666667 10 10
+            style                       3
+            decoration                  
+            visible                     when(((FUNC_257() > 5) && (FUNC_256() > 5)));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            background                  "hud_killstreak_bar_full"
+        }
+        itemDef
+        {
+            rect                        -14.666667 -98.66667 13.333334 6.666667 10 10
+            style                       3
+            decoration                  
+            visible                     when(((FUNC_256() > 6) && (FUNC_257() < 7)));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            background                  "hud_killstreak_bar_empty"
+        }
+        itemDef
+        {
+            rect                        -14.666667 -98.66667 13.333334 6.666667 10 10
+            style                       3
+            decoration                  
+            visible                     when(((FUNC_257() > 6) && (FUNC_256() > 6)));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            background                  "hud_killstreak_bar_full"
+        }
+        itemDef
+        {
+            rect                        -14.666667 -104.00001 13.333334 6.666667 10 10
+            style                       3
+            decoration                  
+            visible                     when(((FUNC_256() > 7) && (FUNC_257() < 8)));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            background                  "hud_killstreak_bar_empty"
+        }
+        itemDef
+        {
+            rect                        -14.666667 -104.00001 13.333334 6.666667 10 10
+            style                       3
+            decoration                  
+            visible                     when(((FUNC_257() > 7) && (FUNC_256() > 7)));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            background                  "hud_killstreak_bar_full"
+        }
+        itemDef
+        {
+            rect                        -14.666667 -109.333336 13.333334 6.666667 10 10
+            style                       3
+            decoration                  
+            visible                     when(((FUNC_256() > 8) && (FUNC_257() < 9)));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            background                  "hud_killstreak_bar_empty"
+        }
+        itemDef
+        {
+            rect                        -14.666667 -109.333336 13.333334 6.666667 10 10
+            style                       3
+            decoration                  
+            visible                     when(((FUNC_257() > 8) && (FUNC_256() > 8)));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            background                  "hud_killstreak_bar_full"
+        }
+        itemDef
+        {
+            rect                        -14.666667 -114.66667 13.333334 6.666667 10 10
+            style                       3
+            decoration                  
+            visible                     when(((FUNC_256() > 9) && (FUNC_257() < 10)));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            background                  "hud_killstreak_bar_empty"
+        }
+        itemDef
+        {
+            rect                        -14.666667 -114.66667 13.333334 6.666667 10 10
+            style                       3
+            decoration                  
+            visible                     when(((FUNC_257() > 9) && (FUNC_256() > 9)));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            background                  "hud_killstreak_bar_full"
+        }
+        itemDef
+        {
+            rect                        -14.666667 -120.00001 13.333334 6.666667 10 10
+            style                       3
+            decoration                  
+            visible                     when(((FUNC_256() > 10) && (FUNC_257() < 11)));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            background                  "hud_killstreak_bar_empty"
+        }
+        itemDef
+        {
+            rect                        -14.666667 -120.00001 13.333334 6.666667 10 10
+            style                       3
+            decoration                  
+            visible                     when(((FUNC_257() > 10) && (FUNC_256() > 10)));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            background                  "hud_killstreak_bar_full"
+        }
+        itemDef
+        {
+            rect                        -14.666667 -125.333336 13.333334 6.666667 10 10
+            style                       3
+            decoration                  
+            visible                     when(((FUNC_256() > 11) && (FUNC_257() < 12)));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            background                  "hud_killstreak_bar_empty"
+        }
+        itemDef
+        {
+            rect                        -14.666667 -125.333336 13.333334 6.666667 10 10
+            style                       3
+            decoration                  
+            visible                     when(((FUNC_257() > 11) && (FUNC_256() > 11)));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            background                  "hud_killstreak_bar_full"
+        }
+        itemDef
+        {
+            rect                        -14.666667 -130.66667 13.333334 6.666667 10 10
+            style                       3
+            decoration                  
+            visible                     when(((FUNC_256() > 12) && (FUNC_257() < 13)));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            background                  "hud_killstreak_bar_empty"
+        }
+        itemDef
+        {
+            rect                        -14.666667 -130.66667 13.333334 6.666667 10 10
+            style                       3
+            decoration                  
+            visible                     when(((FUNC_257() > 12) && (FUNC_256() > 12)));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            background                  "hud_killstreak_bar_full"
+        }
+        itemDef
+        {
+            rect                        -14.666667 -136 13.333334 6.666667 10 10
+            style                       3
+            decoration                  
+            visible                     when(((FUNC_256() > 13) && (FUNC_257() < 14)));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            background                  "hud_killstreak_bar_empty"
+        }
+        itemDef
+        {
+            rect                        -14.666667 -136 13.333334 6.666667 10 10
+            style                       3
+            decoration                  
+            visible                     when(((FUNC_257() > 13) && (FUNC_256() > 13)));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            background                  "hud_killstreak_bar_full"
+        }
+        itemDef
+        {
+            rect                        -14.666667 -141.33333 13.333334 6.666667 10 10
+            style                       3
+            decoration                  
+            visible                     when(((FUNC_256() > 14) && (FUNC_257() < 15)));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            background                  "hud_killstreak_bar_empty"
+        }
+        itemDef
+        {
+            rect                        -14.666667 -141.33333 13.333334 6.666667 10 10
+            style                       3
+            decoration                  
+            visible                     when(((FUNC_257() > 14) && (FUNC_256() > 14)));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            background                  "hud_killstreak_bar_full"
+        }
+        itemDef
+        {
+            rect                        -14.666667 -146.66667 13.333334 6.666667 10 10
+            style                       3
+            decoration                  
+            visible                     when(((FUNC_256() > 15) && (FUNC_257() < 16)));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            background                  "hud_killstreak_bar_empty"
+        }
+        itemDef
+        {
+            rect                        -14.666667 -146.66667 13.333334 6.666667 10 10
+            style                       3
+            decoration                  
+            visible                     when(((FUNC_257() > 15) && (FUNC_256() > 15)));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            background                  "hud_killstreak_bar_full"
+        }
+        itemDef
+        {
+            rect                        -14.666667 -152 13.333334 6.666667 10 10
+            style                       3
+            decoration                  
+            visible                     when(((FUNC_256() > 16) && (FUNC_257() < 17)));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            background                  "hud_killstreak_bar_empty"
+        }
+        itemDef
+        {
+            rect                        -14.666667 -152 13.333334 6.666667 10 10
+            style                       3
+            decoration                  
+            visible                     when(((FUNC_257() > 16) && (FUNC_256() > 16)));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            background                  "hud_killstreak_bar_full"
+        }
+        itemDef
+        {
+            rect                        -14.666667 -157.33333 13.333334 6.666667 10 10
+            style                       3
+            decoration                  
+            visible                     when(((FUNC_256() > 17) && (FUNC_257() < 18)));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            background                  "hud_killstreak_bar_empty"
+        }
+        itemDef
+        {
+            rect                        -14.666667 -157.33333 13.333334 6.666667 10 10
+            style                       3
+            decoration                  
+            visible                     when(((FUNC_257() > 17) && (FUNC_256() > 17)));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            background                  "hud_killstreak_bar_full"
+        }
+        itemDef
+        {
+            rect                        -14.666667 -162.66667 13.333334 6.666667 10 10
+            style                       3
+            decoration                  
+            visible                     when(((FUNC_256() > 18) && (FUNC_257() < 19)));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            background                  "hud_killstreak_bar_empty"
+        }
+        itemDef
+        {
+            rect                        -14.666667 -162.66667 13.333334 6.666667 10 10
+            style                       3
+            decoration                  
+            visible                     when(((FUNC_257() > 18) && (FUNC_256() > 18)));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            background                  "hud_killstreak_bar_full"
+        }
+        itemDef
+        {
+            rect                        -14.666667 -168 13.333334 6.666667 10 10
+            style                       3
+            decoration                  
+            visible                     when(((FUNC_256() > 19) && (FUNC_257() < 20)));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            background                  "hud_killstreak_bar_empty"
+        }
+        itemDef
+        {
+            rect                        -14.666667 -168 13.333334 6.666667 10 10
+            style                       3
+            decoration                  
+            visible                     when(((FUNC_257() > 19) && (FUNC_256() > 19)));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            background                  "hud_killstreak_bar_full"
+        }
+        itemDef
+        {
+            rect                        -14.666667 -173.33333 13.333334 6.666667 10 10
+            style                       3
+            decoration                  
+            visible                     when(((FUNC_256() > 20) && (FUNC_257() < 21)));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            background                  "hud_killstreak_bar_empty"
+        }
+        itemDef
+        {
+            rect                        -14.666667 -173.33333 13.333334 6.666667 10 10
+            style                       3
+            decoration                  
+            visible                     when(((FUNC_257() > 20) && (FUNC_256() > 20)));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            background                  "hud_killstreak_bar_full"
+        }
+        itemDef
+        {
+            rect                        -14.666667 -178.66667 13.333334 6.666667 10 10
+            style                       3
+            decoration                  
+            visible                     when(((FUNC_256() > 21) && (FUNC_257() < 22)));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            background                  "hud_killstreak_bar_empty"
+        }
+        itemDef
+        {
+            rect                        -14.666667 -178.66667 13.333334 6.666667 10 10
+            style                       3
+            decoration                  
+            visible                     when(((FUNC_257() > 21) && (FUNC_256() > 21)));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            background                  "hud_killstreak_bar_full"
+        }
+        itemDef
+        {
+            rect                        -14.666667 -184 13.333334 6.666667 10 10
+            style                       3
+            decoration                  
+            visible                     when(((FUNC_256() > 22) && (FUNC_257() < 23)));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            background                  "hud_killstreak_bar_empty"
+        }
+        itemDef
+        {
+            rect                        -14.666667 -184 13.333334 6.666667 10 10
+            style                       3
+            decoration                  
+            visible                     when(((FUNC_257() > 22) && (FUNC_256() > 22)));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            background                  "hud_killstreak_bar_full"
+        }
+        itemDef
+        {
+            rect                        -14.666667 -189.33333 13.333334 6.666667 10 10
+            style                       3
+            decoration                  
+            visible                     when(((FUNC_256() > 23) && (FUNC_257() < 24)));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            background                  "hud_killstreak_bar_empty"
+        }
+        itemDef
+        {
+            rect                        -14.666667 -189.33333 13.333334 6.666667 10 10
+            style                       3
+            decoration                  
+            visible                     when(((FUNC_257() > 23) && (FUNC_256() > 23)));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            background                  "hud_killstreak_bar_full"
+        }
+        itemDef
+        {
+            rect                        -14.666667 -194.66667 13.333334 6.666667 10 10
+            style                       3
+            decoration                  
+            visible                     when(((FUNC_256() > 24) && (FUNC_257() < 25)));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            background                  "hud_killstreak_bar_empty"
+        }
+        itemDef
+        {
+            rect                        -14.666667 -194.66667 13.333334 6.666667 10 10
+            style                       3
+            decoration                  
+            visible                     when(((FUNC_257() > 24) && (FUNC_256() > 24)));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            background                  "hud_killstreak_bar_full"
+        }
+        itemDef
+        {
+            rect                        -14.666667 0 13.333334 0 10 10
+            style                       3
+            decoration                  
+            visible                     1
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            background                  "hud_killstreak_frame_fade_top"
+            exp rect h                  ((FUNC_256()) * (9 * 0.666));
+            exp rect y                  ((- 65) - ((FUNC_256() - 1) * (9 * 0.666)));
+        }
+        itemDef
+        {
+            rect                        -42.666668 -80 20 20 10 10
+            style                       3
+            decoration                  
+            visible                     when((FUNC_258() == 1 && FUNC_256() > 0));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            background                  "hud_killstreak_frame"
+        }
+        itemDef
+        {
+            rect                        -42.666668 -100 20 20 10 10
+            style                       3
+            decoration                  
+            visible                     when((FUNC_258() == 2 && FUNC_256() > 0));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            background                  "hud_killstreak_frame"
+        }
+        itemDef
+        {
+            rect                        -42.666668 -120 20 20 10 10
+            style                       3
+            decoration                  
+            visible                     when((FUNC_258() == 3 && FUNC_256() > 0));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            background                  "hud_killstreak_frame"
+        }
+        itemDef
+        {
+            rect                        -23.333336 -74.666664 9.333334 9.333334 10 10
+            style                       3
+            decoration                  
+            visible                     when((FUNC_258() == 1 && FUNC_256() > 0));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            background                  "hud_killstreak_bridge"
+        }
+        itemDef
+        {
+            rect                        -23.333336 -94.666664 9.333334 9.333334 10 10
+            style                       3
+            decoration                  
+            visible                     when((FUNC_258() == 2 && FUNC_256() > 0));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            background                  "hud_killstreak_bridge"
+        }
+        itemDef
+        {
+            rect                        -23.333336 -114.666664 9.333334 9.333334 10 10
+            style                       3
+            decoration                  
+            visible                     when((FUNC_258() == 3 && FUNC_256() > 0));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            background                  "hud_killstreak_bridge"
+        }
+        itemDef
+        {
+            rect                        -45.333336 -62.666668 25.333334 25.333334 10 10
+            style                       3
+            decoration                  
+            visible                     when((FUNC_262()));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            background                  "hud_killstreak_highlight"
+        }
+        itemDef
+        {
+            rect                        -45.333336 -82.666664 25.333334 25.333334 10 10
+            style                       3
+            decoration                  
+            visible                     when((FUNC_264()));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            background                  "hud_killstreak_highlight"
+        }
+        itemDef
+        {
+            rect                        -45.333336 -102.666664 25.333334 25.333334 10 10
+            style                       3
+            decoration                  
+            visible                     when((FUNC_266()));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            background                  "hud_killstreak_highlight"
+        }
+        itemDef
+        {
+            rect                        -45.333336 -122.666664 25.333334 25.333334 10 10
+            style                       3
+            decoration                  
+            visible                     when((FUNC_268()));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            background                  "hud_killstreak_highlight"
+        }
+        itemDef
+        {
+            rect                        -41.333336 -58.666668 17.333334 17.333334 10 10
+            style                       3
+            decoration                  
+            visible                     when((FUNC_261() && FUNC_259() != 0));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            exp material                (tablelookup("mp/killstreakTable.csv", 0, FUNC_270(), 14));
+        }
+        itemDef
+        {
+            rect                        -41.333336 -58.666668 17.333334 17.333334 10 10
+            style                       3
+            decoration                  
+            visible                     when((FUNC_262()));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            exp material                (tablelookup("mp/killstreakTable.csv", 0, FUNC_270(), 16));
+            exp rect x                  ((- 49 + ((sin(milliseconds() / 90)) * 0.65)) + 7);
+            exp rect y                  ((- 75 + ((sin(milliseconds() / 90)) * 0.65)) + 18);
+            exp rect w                  ((26 + ((sin(milliseconds() / 90)) * 0.65)) - 10);
+            exp rect h                  ((26 + ((sin(milliseconds() / 90)) * 0.65)) - 10);
+        }
+        itemDef
+        {
+            rect                        -41.333336 -58.666668 17.333334 17.333334 10 10
+            style                       3
+            decoration                  
+            visible                     when((!FUNC_261() || !FUNC_262()));
+            textscale                   0.55
+            forecolor                   1 1 1 0.5
+            background                  "hud_iw5_killstreak_box"
+        }
+        itemDef
+        {
+            rect                        -41.333336 -78.666664 17.333334 17.333334 10 10
+            style                       3
+            decoration                  
+            visible                     when((!FUNC_263() && FUNC_271() != 0));
+            textscale                   0.55
+            forecolor                   1 1 1 0.35
+            exp material                (tablelookup("mp/killstreakTable.csv", 0, FUNC_271(), 17));
+        }
+        itemDef
+        {
+            rect                        -41.333336 -78.666664 17.333334 17.333334 10 10
+            style                       3
+            decoration                  
+            visible                     when((FUNC_263() && FUNC_259() != 1 && FUNC_271() != 0));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            exp material                (tablelookup("mp/killstreakTable.csv", 0, FUNC_271(), 14));
+        }
+        itemDef
+        {
+            rect                        -41.333336 -78.666664 17.333334 17.333334 10 10
+            style                       3
+            decoration                  
+            visible                     when((FUNC_264() && FUNC_271() != 0));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            exp material                (tablelookup("mp/killstreakTable.csv", 0, FUNC_271(), 16));
+            exp rect x                  ((- 49 + ((sin(milliseconds() / 90)) * 0.65)) + 7);
+            exp rect y                  (((- 75 + ((sin(milliseconds() / 90)) * 0.65)) - 0 - 26 - 4) + 28);
+            exp rect w                  ((26 + ((sin(milliseconds() / 90)) * 0.65)) - 10);
+            exp rect h                  ((26 + ((sin(milliseconds() / 90)) * 0.65)) - 10);
+        }
+        itemDef
+        {
+            rect                        -41.333336 -78.666664 17.333334 17.333334 10 10
+            style                       3
+            decoration                  
+            visible                     when((!FUNC_263() || !FUNC_264()));
+            textscale                   0.55
+            forecolor                   1 1 1 0.5
+            background                  "hud_iw5_killstreak_box"
+        }
+        itemDef
+        {
+            rect                        -41.333336 -98.666664 17.333334 17.333334 10 10
+            style                       3
+            decoration                  
+            visible                     when((!FUNC_265() && FUNC_272() != 0));
+            textscale                   0.55
+            forecolor                   1 1 1 0.35
+            exp material                (tablelookup("mp/killstreakTable.csv", 0, FUNC_272(), 17));
+        }
+        itemDef
+        {
+            rect                        -41.333336 -98.666664 17.333334 17.333334 10 10
+            style                       3
+            decoration                  
+            visible                     when((FUNC_265() && FUNC_259() != 2 && FUNC_272() != 0));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            exp material                (tablelookup("mp/killstreakTable.csv", 0, FUNC_272(), 14));
+        }
+        itemDef
+        {
+            rect                        -41.333336 -98.666664 17.333334 17.333334 10 10
+            style                       3
+            decoration                  
+            visible                     when((FUNC_266() && FUNC_272() != 0));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            exp material                (tablelookup("mp/killstreakTable.csv", 0, FUNC_272(), 16));
+            exp rect x                  ((- 49 + ((sin(milliseconds() / 90)) * 0.65)) + 7);
+            exp rect y                  (((- 75 - 0 - 26 * 2 - 4 * 2) + ((sin(milliseconds() / 90)) * 0.65)) + 38);
+            exp rect w                  ((26 + ((sin(milliseconds() / 90)) * 0.65)) - 10);
+            exp rect h                  ((26 + ((sin(milliseconds() / 90)) * 0.65)) - 10);
+        }
+        itemDef
+        {
+            rect                        -41.333336 -98.666664 17.333334 17.333334 10 10
+            style                       3
+            decoration                  
+            visible                     when((!FUNC_265() || !FUNC_266()));
+            textscale                   0.55
+            forecolor                   1 1 1 0.5
+            background                  "hud_iw5_killstreak_box"
+        }
+        itemDef
+        {
+            rect                        -41.333336 -118.666664 17.333334 17.333334 10 10
+            style                       3
+            decoration                  
+            visible                     when((!FUNC_267() && FUNC_273() != 0));
+            textscale                   0.55
+            forecolor                   1 1 1 0.35
+            exp material                (tablelookup("mp/killstreakTable.csv", 0, FUNC_273(), 17));
+        }
+        itemDef
+        {
+            rect                        -41.333336 -118.666664 17.333334 17.333334 10 10
+            style                       3
+            decoration                  
+            visible                     when((FUNC_267() && FUNC_259() != 3 && FUNC_273() != 0));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            exp material                (tablelookup("mp/killstreakTable.csv", 0, FUNC_273(), 14));
+        }
+        itemDef
+        {
+            rect                        -41.333336 -118.666664 17.333334 17.333334 10 10
+            style                       3
+            decoration                  
+            visible                     when((FUNC_268() && FUNC_273() != 0));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            exp material                (tablelookup("mp/killstreakTable.csv", 0, FUNC_273(), 16));
+            exp rect x                  ((- 49 + ((sin(milliseconds() / 90)) * 0.65)) + 7);
+            exp rect y                  (((- 75 - 0 - 26 * 3 - 4 * 3) + ((sin(milliseconds() / 90)) * 0.65)) + 48);
+            exp rect w                  ((26 + ((sin(milliseconds() / 90)) * 0.65)) - 10);
+            exp rect h                  ((26 + ((sin(milliseconds() / 90)) * 0.65)) - 10);
+        }
+        itemDef
+        {
+            rect                        -41.333336 -118.666664 17.333334 17.333334 10 10
+            style                       3
+            decoration                  
+            visible                     when((!FUNC_267() || !FUNC_268()));
+            textscale                   0.55
+            forecolor                   1 1 1 0.5
+            background                  "hud_iw5_killstreak_box"
+        }
+        itemDef
+        {
+            rect                        -41.333336 -138.66667 17.333334 17.333334 10 10
+            style                       3
+            decoration                  
+            visible                     when((FUNC_269()));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            background                  "specialty_perks_all"
+        }
+        itemDef
+        {
+            rect                        -26.666668 -57 6.666667 14 10 10
+            style                       3
+            decoration                  
+            visible                     when((FUNC_261() && ((FUNC_274()) || (FUNC_259() == 0))));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            background                  "hud_killstreak_dpad_arrow_right"
+        }
+        itemDef
+        {
+            rect                        -39.333336 -60.666668 13.333334 5.3333335 10 10
+            style                       3
+            decoration                  
+            visible                     when((FUNC_262() && FUNC_260()));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            background                  "hud_killstreak_dpad_arrow_up"
+        }
+        itemDef
+        {
+            rect                        -39.333336 -44 13.333334 6.666667 10 10
+            style                       3
+            decoration                  
+            visible                     when((FUNC_262() && FUNC_260()));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            background                  "hud_killstreak_dpad_arrow_down"
+        }
+        itemDef
+        {
+            rect                        -26.666668 -77 6.666667 14 10 10
+            style                       3
+            decoration                  
+            visible                     when((FUNC_264()));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            background                  "hud_killstreak_dpad_arrow_right"
+        }
+        itemDef
+        {
+            rect                        -39.333336 -80.666664 13.333334 5.3333335 10 10
+            style                       3
+            decoration                  
+            visible                     when((FUNC_264() && FUNC_260()));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            background                  "hud_killstreak_dpad_arrow_up"
+        }
+        itemDef
+        {
+            rect                        -39.333336 -64 13.333334 6.666667 10 10
+            style                       3
+            decoration                  
+            visible                     when((FUNC_264() && FUNC_260()));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            background                  "hud_killstreak_dpad_arrow_down"
+        }
+        itemDef
+        {
+            rect                        -26.666668 -97 6.666667 14 10 10
+            style                       3
+            decoration                  
+            visible                     when((FUNC_266()));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            background                  "hud_killstreak_dpad_arrow_right"
+        }
+        itemDef
+        {
+            rect                        -39.333336 -100.666664 13.333334 5.3333335 10 10
+            style                       3
+            decoration                  
+            visible                     when((FUNC_266() && FUNC_260()));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            background                  "hud_killstreak_dpad_arrow_up"
+        }
+        itemDef
+        {
+            rect                        -39.333336 -84.00001 13.333334 6.666667 10 10
+            style                       3
+            decoration                  
+            visible                     when((FUNC_266() && FUNC_260()));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            background                  "hud_killstreak_dpad_arrow_down"
+        }
+        itemDef
+        {
+            rect                        -26.666668 -117 6.666667 14 10 10
+            style                       3
+            decoration                  
+            visible                     when((FUNC_268()));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            background                  "hud_killstreak_dpad_arrow_right"
+        }
+        itemDef
+        {
+            rect                        -39.333336 -120.666664 13.333334 5.3333335 10 10
+            style                       3
+            decoration                  
+            visible                     when((FUNC_268() && FUNC_260()));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            background                  "hud_killstreak_dpad_arrow_up"
+        }
+        itemDef
+        {
+            rect                        -39.333336 -104.00001 13.333334 6.666667 10 10
+            style                       3
+            decoration                  
+            visible                     when((FUNC_268() && FUNC_260()));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            background                  "hud_killstreak_dpad_arrow_down"
+        }
+    }
+}

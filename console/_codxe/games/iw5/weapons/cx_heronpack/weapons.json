@@ -1,0 +1,26 @@
+{
+  "weapons": [
+    {
+      "name": "iw5_cxheron_mp",
+      "category": "weapon_sniper",
+      "display": "WEAPON_CXHERON",
+      "image": "weapon_l96a1",
+      "description": "PERKS_SNIPER_BOLT",
+      "stats": [
+        85,
+        95,
+        100,
+        20,
+        66
+      ],
+      "attachments": [
+        "acog",
+        "silencer03",
+        "thermal",
+        "xmags",
+        "heartbeat",
+        "vzscope"
+      ]
+    }
+  ]
+}

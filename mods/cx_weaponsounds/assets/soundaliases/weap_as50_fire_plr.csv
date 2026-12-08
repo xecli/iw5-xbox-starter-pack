@@ -1,0 +1,2 @@
+name,subtitle,secondary,chain,mixer_group,language_variant,file,sequence,vol_min,vol_max,vol_mod,pitch_min,pitch_max,dist_min,dist_max,velocity_min,flags,master_priority,master_percentage,slave_percentage,probability,lfe_percentage,center_percentage,start_delay,volume_falloff_curve,envelop_min,envelop_max,envelop_percentage,speaker_map,file_group,file_exists
+weap_as50_fire_plr,,,,weapons,english,cx_weaponsounds/zap,0,0.96,0.98,64,1.05,1.15,5e+05,2500000,0,0x00006280,50,0,0.9,1,0.3,0,0,cx_weaponsounds_curve,0,0,0,,,

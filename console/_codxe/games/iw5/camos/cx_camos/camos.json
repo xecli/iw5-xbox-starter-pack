@@ -1,0 +1,25 @@
+{
+  "_comment": [
+    "CodXe IW5 Starter Pack camo set: three original patterns drawn by make_camos.py, no game art."
+  ],
+  "camos": [
+    {
+      "row": 1,
+      "camo": "classic",
+      "name": "BASALT",
+      "description": "A grey and charcoal digital pattern."
+    },
+    {
+      "row": 2,
+      "camo": "snow",
+      "name": "TIDEWATER",
+      "description": "Blue-green woodland blotches on sand."
+    },
+    {
+      "row": 3,
+      "camo": "multi",
+      "name": "EMBER",
+      "description": "Black tiger stripes over rust and orange."
+    }
+  ]
+}

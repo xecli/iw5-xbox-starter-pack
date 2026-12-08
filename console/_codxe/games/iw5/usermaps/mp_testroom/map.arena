@@ -1,0 +1,9 @@
+{
+	map		"mp_testroom"
+	longname	"MPUI_TESTROOM"
+	description	"MPUI_DESC_MAP_TESTROOM"
+	gametype	"dm war conf"
+	allieschar "sas_urban"
+	axischar "opforce_henchmen"
+	mapimage	"preview_mp_testroom"
+}

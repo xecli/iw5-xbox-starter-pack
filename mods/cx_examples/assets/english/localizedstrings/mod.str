@@ -1,0 +1,22 @@
+VERSION             "1"
+FILENOTES           "cx_examples: strings of the CodXe IW5 Starter Pack example"
+
+REFERENCE           MENU_CREATE_A_CLASS_CAPS
+LANG_ENGLISH        "CREATE A CLASS (CX EXAMPLES)"
+
+REFERENCE           MPUI_CREATE_A_CLASS_CAP
+LANG_ENGLISH        "CREATE A CLASS (CX EXAMPLES)"
+
+REFERENCE           CX_EXAMPLES_TIP_1
+LANG_ENGLISH        "CX EXAMPLES: a new string in mod.str, picked by a loose mp/didyouknow.csv."
+
+REFERENCE           CX_EXAMPLES_TIP_2
+LANG_ENGLISH        "CX EXAMPLES: Dome is amber - vision/mp_dome.vision in mod.ff."
+
+REFERENCE           CX_EXAMPLES_TIP_3
+LANG_ENGLISH        "CX EXAMPLES: smoke grenades make a green cloud - an own effect in mod.ff."
+
+REFERENCE           CX_EXAMPLES_TIP_4
+LANG_ENGLISH        "CX EXAMPLES: the menu cursor plays a chime - an own sound in mod.ff."
+
+ENDMARKER

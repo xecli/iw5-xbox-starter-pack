@@ -1,0 +1,159 @@
+{
+    menuDef
+    {
+        name                        "weaponbar_hd"
+        rect                        0 -20 640 480 4 4
+        priority                    64
+        visible                     when((FUNC_91() && !FUNC_84() && FUNC_75()));
+        itemDef
+        {
+            rect                        -246.66667 -21.333334 200 21.333334 10 10
+            style                       3
+            decoration                  
+            visible                     1
+            textscale                   0.55
+            forecolor                   1 0.74 0.24 1
+            background                  "hud_iw5_divider"
+        }
+        itemDef
+        {
+            rect                        -115.333336 -5.3333335 37.333336 0.6666667 10 10
+            decoration                  
+            type                        8
+            dataType                    0
+            visible                     1
+            ownerdraw                   119
+            textscale                   0.437475
+            textstyle                   6
+            textfont                    9
+            forecolor                   1 0.74 0.24 1
+        }
+        itemDef
+        {
+            name                        "clipGraphic"
+            rect                        -115.333336 -16 0 0 10 10
+            decoration                  
+            type                        8
+            dataType                    0
+            visible                     1
+            ownerdraw                   117
+            textscale                   0.55
+            forecolor                   1 0.74 0.24 0.65
+        }
+        itemDef
+        {
+            name                        "clipGraphic"
+            rect                        -115.333336 -28 0 0 10 10
+            decoration                  
+            type                        8
+            dataType                    0
+            visible                     1
+            ownerdraw                   121
+            textscale                   0.55
+            forecolor                   1 0.74 0.24 0.65
+        }
+        itemDef
+        {
+            rect                        -132.66667 18.000002 37.333336 0.6666667 10 10
+            decoration                  
+            type                        8
+            dataType                    0
+            visible                     when((inkillcam() || spectatingclient()));
+            ownerdraw                   83
+            textalign                   2
+            textscale                   0.3333
+            textstyle                   3
+            textfont                    10
+            forecolor                   1 0.74 0.24 1
+        }
+        itemDef
+        {
+            rect                        -132.66667 18.000002 37.333336 0.6666667 10 10
+            decoration                  
+            type                        8
+            dataType                    0
+            visible                     when((FUNC_69() && FUNC_73()));
+            ownerdraw                   81
+            textalign                   2
+            textscale                   0.3333
+            textstyle                   3
+            textfont                    10
+            forecolor                   1 0.74 0.24 1
+        }
+        itemDef
+        {
+            name                        "lowammowarning"
+            rect                        -50 0 100 100 2 2
+            decoration                  
+            type                        8
+            dataType                    0
+            visible                     when((FUNC_69() && FUNC_73() && FUNC_89() && dvarstring(ui_gametype) != "oic"));
+            ownerdraw                   120
+            textalign                   9
+            textscale                   0.3333
+            textstyle                   3
+            textfont                    9
+            forecolor                   1 0.74 0.24 0.65
+        }
+        itemDef
+        {
+            name                        "offhandFragIcon"
+            rect                        -100 -1 18 18 10 10
+            decoration                  
+            type                        8
+            dataType                    0
+            visible                     when((FUNC_159() > 1));
+            ownerdraw                   103
+            textscale                   0.55
+            forecolor                   1 0.74 0.24 1
+        }
+        itemDef
+        {
+            name                        "offhandFragIcon"
+            rect                        -96 -1 18 18 10 10
+            decoration                  
+            type                        8
+            dataType                    0
+            visible                     when((FUNC_159()));
+            ownerdraw                   103
+            textscale                   0.55
+            forecolor                   1 0.74 0.24 1
+        }
+        itemDef
+        {
+            name                        "offhandSmokeIcon"
+            rect                        -125 -1 18 18 10 10
+            decoration                  
+            type                        8
+            dataType                    0
+            visible                     when((FUNC_160() > 2));
+            ownerdraw                   104
+            textscale                   0.55
+            forecolor                   1 0.74 0.24 1
+        }
+        itemDef
+        {
+            name                        "offhandSmokeIcon"
+            rect                        -121 -1 18 18 10 10
+            decoration                  
+            type                        8
+            dataType                    0
+            visible                     when((FUNC_160() > 1));
+            ownerdraw                   104
+            textscale                   0.55
+            forecolor                   1 0.74 0.24 1
+        }
+        itemDef
+        {
+            name                        "offhandSmokeIcon"
+            rect                        -117 -1 18 18 10 10
+            decoration                  
+            type                        8
+            dataType                    0
+            visible                     when((FUNC_160()));
+            ownerdraw                   104
+            textscale                   0.55
+            forecolor                   1 0.74 0.24 1
+        }
+    }
+}

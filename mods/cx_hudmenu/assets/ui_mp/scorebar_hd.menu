@@ -1,0 +1,388 @@
+{
+    menuDef
+    {
+        name                        "scorebar_hd"
+        rect                        0 -20 640 480 8 8
+        priority                    64
+        visible                     when((FUNC_91() && !inkillcam() && !FUNC_84()));
+        itemDef
+        {
+            rect                        13.333334 -10.666667 128 12 8 10
+            style                       3
+            decoration                  
+            visible                     when(((team("name") != "TEAM_SPECTATOR")));
+            textscale                   0.55
+            forecolor                   0.75 0.75 0.75 1
+            background                  "hud_scorebar_topbar_bg"
+        }
+        itemDef
+        {
+            rect                        137.33334 -10.666667 17.333334 12 8 10
+            style                       3
+            decoration                  
+            visible                     when(((team("name") != "TEAM_SPECTATOR")));
+            textscale                   0.55
+            forecolor                   0.75 0.75 0.75 1
+            background                  "hud_scorebar_topcap_bg"
+        }
+        itemDef
+        {
+            rect                        13.333334 -10.666667 114.66667 12 8 10
+            style                       3
+            decoration                  
+            visible                     when(((team("name") != "TEAM_SPECTATOR")));
+            textscale                   0.55
+            forecolor                   0.63 0.86 0.6 1
+            background                  "hud_scorebar_topbar"
+            exp rect w                  ((20 / 1.5) + FUNC_120() * (172 / 1.5));
+        }
+        itemDef
+        {
+            rect                        128 -10.666667 10.666667 12 8 10
+            style                       3
+            decoration                  
+            visible                     when(((team("name") != "TEAM_SPECTATOR")));
+            textscale                   0.55
+            forecolor                   0.872 0.945 0.872 1
+            background                  "hud_scorebar_topcap"
+            exp rect x                  (((20 + 20) / 1.5) + (FUNC_120() * (172 / 1.5)) - (6 / 1.5));
+        }
+        itemDef
+        {
+            rect                        13.333334 2.666667 128 10.666667 8 10
+            style                       3
+            decoration                  
+            visible                     when(((team("name") != "TEAM_SPECTATOR")));
+            textscale                   0.55
+            forecolor                   0.75 0.75 0.75 1
+            background                  "hud_scorebar_bottombar_bg"
+        }
+        itemDef
+        {
+            rect                        137.33334 2.666667 10.666667 10.666667 8 10
+            style                       3
+            decoration                  
+            visible                     when(((team("name") != "TEAM_SPECTATOR")));
+            textscale                   0.55
+            forecolor                   0.75 0.75 0.75 1
+            background                  "hud_scorebar_bottomcap_bg"
+        }
+        itemDef
+        {
+            rect                        13.333334 2.666667 114.66667 10.666667 8 10
+            style                       3
+            decoration                  
+            visible                     when(((team("name") != "TEAM_SPECTATOR")));
+            textscale                   0.55
+            forecolor                   0.78 0.278 0.239 1
+            background                  "hud_scorebar_bottombar"
+            exp rect w                  (((20) / 1.5) + FUNC_121() * (172 / 1.5));
+        }
+        itemDef
+        {
+            rect                        128 2.666667 10.666667 10.666667 8 10
+            style                       3
+            decoration                  
+            visible                     when(((team("name") != "TEAM_SPECTATOR")));
+            textscale                   0.55
+            forecolor                   0.921 0.892 0.892 1
+            background                  "hud_scorebar_bottomcap"
+            exp rect x                  (((20 + 20) / 1.5) + (FUNC_121() * (172 / 1.5)) - (6 / 1.5));
+        }
+        itemDef
+        {
+            rect                        6 126 100 30 8 8
+            decoration                  
+            visible                     when((!FUNC_98() && !FUNC_107() && ((FUNC_101() && FUNC_100()) || dvarint(ui_override_halftime) == 1)));
+            textalign                   4
+            textscale                   0.3333
+            textstyle                   6
+            textfont                    10
+            forecolor                   1 1 1 0.65
+            exp text                    ("@MPUI_FIRST_HALF");
+        }
+        itemDef
+        {
+            rect                        6 126 100 30 8 8
+            decoration                  
+            visible                     when((!FUNC_98() && !FUNC_107() && ((FUNC_101() && !FUNC_100()) || dvarint(ui_override_halftime) == 2)));
+            textalign                   4
+            textscale                   0.3333
+            textstyle                   6
+            textfont                    10
+            forecolor                   1 1 1 0.65
+            exp text                    ("@MPUI_SECOND_HALF");
+        }
+        itemDef
+        {
+            rect                        6 126 100 30 8 8
+            decoration                  
+            visible                     when((FUNC_98() && !FUNC_107()));
+            textalign                   4
+            textscale                   0.3333
+            textstyle                   6
+            textfont                    10
+            forecolor                   0.85 0.4 0.4 1
+            exp text                    ("@MP_OVERTIME");
+        }
+        itemDef
+        {
+            rect                        112 26 48 48 8 8
+            style                       3
+            decoration                  
+            visible                     when((FUNC_129() > 0 && FUNC_129() < 4));
+            textscale                   0.55
+            forecolor                   1 1 1 0.5
+            exp material                ("hud_suitcase_bomb");
+        }
+        itemDef
+        {
+            rect                        112 85 48 48 8 8
+            style                       3
+            decoration                  
+            visible                     when((FUNC_129() == 4));
+            textscale                   0.55
+            forecolor                   1 1 1 1
+            exp material                ("dpad_killstreak_nuke");
+        }
+        itemDef
+        {
+            rect                        112 26 100 30 8 8
+            decoration                  
+            visible                     when(((team("name") != "TEAM_SPECTATOR") && FUNC_164()));
+            textalign                   4
+            textscale                   0.3333
+            textstyle                   7
+            textfont                    10
+            forecolor                   1 0.55 0.55 1
+            exp text                    ("@MENU_SAB_DANGER");
+        }
+        itemDef
+        {
+            rect                        112 26 100 30 8 8
+            decoration                  
+            visible                     when(((team("name") != "TEAM_SPECTATOR") && FUNC_167()));
+            textalign                   4
+            textscale                   0.3333
+            textstyle                   7
+            textfont                    10
+            forecolor                   1 1 1 1
+            exp text                    ("@MENU_SAB_NEUTRAL");
+        }
+        itemDef
+        {
+            rect                        112 26 100 30 8 8
+            decoration                  
+            visible                     when(((team("name") != "TEAM_SPECTATOR") && FUNC_165()));
+            textalign                   4
+            textscale                   0.3333
+            textstyle                   7
+            textfont                    10
+            forecolor                   0.63 0.86 0.6 1
+            exp text                    ("@MENU_SAB_SAFE");
+        }
+        itemDef
+        {
+            rect                        112 26 100 30 8 8
+            decoration                  
+            visible                     when(((team("name") != "TEAM_SPECTATOR") && FUNC_166()));
+            textalign                   4
+            textscale                   0.3333
+            textstyle                   7
+            textfont                    10
+            forecolor                   1 0.55 0.55 1
+            exp text                    ("@MENU_CONTESTED");
+        }
+        itemDef
+        {
+            rect                        1.3333334 -24 54.666668 54.666668 8 10
+            decoration                  
+            visible                     when((FUNC_103() >= 60 && !dvarint(ui_bomb_timer)));
+            textalign                   13
+            textaligny                  -58
+            textscale                   0.3333
+            textstyle                   8
+            textfont                    10
+            forecolor                   1 1 1 1
+            exp text                    (secondsascountdown(FUNC_103()));
+        }
+        itemDef
+        {
+            rect                        1.3333334 -24 54.666668 54.666668 8 10
+            decoration                  
+            visible                     when((FUNC_103() >= 30 && FUNC_103() < 60 && !dvarint(ui_bomb_timer)));
+            textalign                   13
+            textaligny                  -58
+            textscale                   0.3333
+            textstyle                   8
+            textfont                    10
+            forecolor                   0.85 0.5 0 1
+            glowcolor                   0.75 0.55 0 1
+            exp text                    (secondsascountdown(FUNC_103()));
+            editField                   0 0 0 0 0 0 0 0
+        }
+        itemDef
+        {
+            rect                        1.3333334 -24 54.666668 54.666668 8 10
+            decoration                  
+            visible                     when((FUNC_103() >= 0 && FUNC_103() < 30 && !dvarint(ui_bomb_timer)));
+            textalign                   12
+            textaligny                  -58
+            textscale                   0.3333
+            textstyle                   8
+            textfont                    10
+            forecolor                   0.85 0.4 0.4 1
+            glowcolor                   1 0.25 0 1
+            exp text                    (FUNC_106());
+            editField                   0 0 0 0 0 0 0 0
+        }
+        itemDef
+        {
+            rect                        112 42 100 30 8 8
+            decoration                  
+            visible                     when((FUNC_174()));
+            textalign                   4
+            textscale                   0.3333
+            textstyle                   6
+            textfont                    10
+            forecolor                   1 1 1 1
+            glowcolor                   1 0.25 0 1
+            exp text                    (FUNC_177());
+            editField                   0 0 0 0 0 0 0 0
+        }
+        itemDef
+        {
+            rect                        112 93 100 30 8 8
+            decoration                  
+            visible                     when((dvarint(ui_bomb_timer) == 4 && dvarint(ui_inhostmigration) == 0));
+            textalign                   4
+            textscale                   0.3333
+            textstyle                   6
+            textfont                    10
+            forecolor                   1 1 1 1
+            glowcolor                   1 0.25 0 1
+            exp text                    (FUNC_180());
+            editField                   0 0 0 0 0 0 0 0
+        }
+        itemDef
+        {
+            rect                        112 26 100 30 8 8
+            decoration                  
+            visible                     when((!FUNC_98() && FUNC_181()));
+            textalign                   4
+            textscale                   0.3333
+            textstyle                   6
+            textfont                    10
+            forecolor                   1 1 1 1
+            glowcolor                   1 0.25 0 1
+            exp text                    (FUNC_187());
+            editField                   0 0 0 0 0 0 0 0
+        }
+        itemDef
+        {
+            rect                        112 26 100 30 8 8
+            decoration                  
+            visible                     when((FUNC_182()));
+            textalign                   12
+            textscale                   0.3333
+            textstyle                   6
+            textfont                    10
+            forecolor                   1 1 1 1
+            glowcolor                   1 0.25 0 1
+            exp text                    (FUNC_188());
+            editField                   0 0 0 0 0 0 0 0
+        }
+        itemDef
+        {
+            rect                        112 26 100 30 8 8
+            decoration                  
+            visible                     when((FUNC_98() && FUNC_181()));
+            textalign                   4
+            textscale                   0.3333
+            textstyle                   6
+            textfont                    10
+            forecolor                   1 1 1 1
+            glowcolor                   1 0.25 0 1
+            exp text                    (FUNC_189());
+            editField                   0 0 0 0 0 0 0 0
+        }
+        itemDef
+        {
+            rect                        1.3333334 -11.333334 0.6666667 0.6666667 8 10
+            decoration                  
+            visible                     when(((milliseconds() % 30000) > 0 && (milliseconds() % 30000) < 4000 && (FUNC_103() < 0 || FUNC_103() > 60)));
+            textscale                   0.3333
+            textstyle                   6
+            textfont                    10
+            forecolor                   1 0.8 0.4 0.85
+            exp text                    (gametypename());
+        }
+        itemDef
+        {
+            text                        "@MPUI_WINNING_CAPS"
+            rect                        1.3333334 -11.333334 0.6666667 0.6666667 8 10
+            decoration                  
+            visible                     when(((team("name") != "TEAM_SPECTATOR") && FUNC_122() && (((milliseconds() % 30000) > 4000 && (milliseconds() % 30000) < 30000) || (FUNC_103() >= 0 && FUNC_103() <= 60))));
+            textscale                   0.3333
+            textstyle                   6
+            textfont                    10
+            forecolor                   0.4 1 0.4 1
+        }
+        itemDef
+        {
+            text                        "@MPUI_LOSING_CAPS"
+            rect                        1.3333334 -11.333334 0.6666667 0.6666667 8 10
+            decoration                  
+            visible                     when(((team("name") != "TEAM_SPECTATOR") && FUNC_124() && (((milliseconds() % 30000) > 4000 && (milliseconds() % 30000) < 30000) || (FUNC_103() >= 0 && FUNC_103() <= 60))));
+            textscale                   0.3333
+            textstyle                   6
+            textfont                    10
+            forecolor                   1 0.4 0.4 1
+        }
+        itemDef
+        {
+            text                        "@MPUI_TIED_CAPS"
+            rect                        1.3333334 -11.333334 0.6666667 0.6666667 8 10
+            decoration                  
+            visible                     when(((team("name") != "TEAM_SPECTATOR") && FUNC_123() && (((milliseconds() % 30000) > 4000 && (milliseconds() % 30000) < 30000) || (FUNC_103() >= 0 && FUNC_103() <= 60))));
+            textscale                   0.3333
+            textstyle                   6
+            textfont                    10
+            forecolor                   1 1 0.5 1
+        }
+        itemDef
+        {
+            rect                        1.3333334 -14.666667 16 16 8 10
+            style                       3
+            decoration                  
+            visible                     when(((team("name") != "TEAM_SPECTATOR")));
+            textscale                   0.55
+            forecolor                   0.63 0.86 0.6 1
+            background                  "hud_teamcaret"
+        }
+        itemDef
+        {
+            rect                        13.333334 0.6666667 0.6666667 0.6666667 8 10
+            decoration                  
+            visible                     when(((team("name") != "TEAM_SPECTATOR")));
+            textalign                   12
+            textscale                   0.3333
+            textstyle                   7
+            textfont                    10
+            forecolor                   1 1 1 1
+            exp text                    (FUNC_118());
+        }
+        itemDef
+        {
+            rect                        13.333334 0.6666667 0.6666667 0.6666667 8 10
+            decoration                  
+            visible                     when(((team("name") != "TEAM_SPECTATOR")));
+            textalign                   4
+            textscale                   0.3333
+            textstyle                   7
+            textfont                    10
+            forecolor                   1 1 1 1
+            exp text                    (FUNC_119());
+        }
+    }
+}

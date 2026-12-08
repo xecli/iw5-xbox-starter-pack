@@ -1,0 +1,3 @@
+xanim,pb_cx_sprint_smg_right
+rawfile,animtrees/multiplayer.atr
+rawfile,mp/playeranim.script

@@ -1,0 +1,33 @@
+{
+    menuDef
+    {
+        name                        "dpad_hd"
+        rect                        0 -16 640 480 4 4
+        priority                    64
+        visible                     when((FUNC_91() && !FUNC_84() && FUNC_75()));
+        itemDef
+        {
+            rect                        -78.66667 -29.333334 42.666668 42.666668 10 10
+            style                       3
+            decoration                  
+            visible                     when((actionslotusable(3)));
+            textscale                   0.55
+            forecolor                   1 0.9 0.5 1
+            background                  "hud_dpad_arrow_left"
+        }
+        itemDef
+        {
+            rect                        -71.5 -25.5 25 25 10 10
+            type                        8
+            dataType                    0
+            visible                     1
+            ownerdraw                   173
+            textalign                   2
+            textalignx                  -15
+            textscale                   0.3333
+            textstyle                   3
+            textfont                    10
+            forecolor                   1 1 1 1
+        }
+    }
+}
